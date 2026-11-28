@@ -17,3 +17,5 @@ The first actual pilot cost 48 credits according to the historical production re
 - [Historical telephone operating instructions, Library of Congress](https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec01000/usteledirec01000.pdf): handset first, dial tone, rotary finger stop and return, ringing/busy after dialing. US directory used for mechanical principle only, not Iranian numbering.
  
 No claim of perfect generation, exact timing enforcement by Flow, zero failures, or real video validation.
+
+Executable media review gate: [media-gate.mjs](media-gate.mjs); see QA-GATE for required preflight records and actual V4 subtitles. No V1 cues allowed.
