@@ -1,0 +1,55 @@
+{
+  "revision": "V4",
+  "ok": true,
+  "stats": {
+    "episodes": 30,
+    "shots": 180,
+    "dialogue": 228,
+    "sfx": 124,
+    "cues": 352,
+    "shotBoundaries": 150,
+    "episodeBoundaries": 29,
+    "timeJumps": 5,
+    "visibleActorChecks": 238,
+    "offscreenVoiceChecks": 27
+  },
+  "errors": [],
+  "negativeTests": [
+    {
+      "case": 1,
+      "rejected": true,
+      "error": "EP01/SH01: invalid/overlapping cue 0.1-2.0"
+    },
+    {
+      "case": 2,
+      "rejected": true,
+      "error": "EP01/SH01: visible speaker absent Maliheh"
+    },
+    {
+      "case": 3,
+      "rejected": true,
+      "error": "EP01/SH03: unexplained shot-state boundary"
+    },
+    {
+      "case": 4,
+      "rejected": true,
+      "error": "EP01/SH01: unknown location"
+    },
+    {
+      "case": 5,
+      "rejected": true,
+      "error": "EP01/SH01: mixed human and magical layers"
+    },
+    {
+      "case": 6,
+      "rejected": true,
+      "error": "EP01: expected six shots"
+    },
+    {
+      "case": 7,
+      "rejected": true,
+      "error": "EP01/SH01: invalid offscreen speaker Amir@phone"
+    }
+  ],
+  "warning": "Static text checks, not real media or pronunciation approval."
+}

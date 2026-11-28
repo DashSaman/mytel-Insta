@@ -1,1 +1,8 @@
-References: @Nosratollah + the LivingRoomNight image as an ingredient. Do NOT attach @Zangi here.
+DIRECTOR V4 — read canonical episode and QA-GATE before using. Verify real saved refs, x1, native audio and budget before generation.
+- **Environment:** `LR_NIGHT` / LivingRoomNight
+- **Visible references (select actual chips):** @Nosratollah ([haj-nosratollah.png](../../../haj-nosratollah.png))
+- **Saved voice references:** Nosratollah: MYTEL_NOSRATOLLAH_FA
+- **Continuity props (attach only if visible / needed):** ZangiPlain or animated Zangi, as layer dictates; same mustard hardware
+- **Foreground telephone state:** `ring>live`
+- **Start (0s):** Plain mustard phone matching Zangi silhouette, handset seated, ringing; father already at table.
+- **End (8s):** Father holds yellow receiver at right ear, call connected.

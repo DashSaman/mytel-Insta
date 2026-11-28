@@ -1,0 +1,13 @@
+{
+  "_note": "FINAL cue times for EP01. Start/end are relative to each clip and come from local speech recognition (faster-whisper medium) of the real Flow clips: 0.15 s lead-in before the first word, tail held for readability, clamped to the clip. Text keeps the approved script spelling.",
+  "style": {"font": "Vazirmatn", "font_size": 62, "margin_v": 640},
+  "cues": [
+    {"shot": 1, "start": 2.4, "end": 6.1, "text": "الو! باز عاشق‌ها افتادن به جون خط!"},
+    {"shot": 2, "start": 5.05, "end": 8.04, "text": "ملیحه؟ خودتی؟"},
+    {"shot": 3, "start": 1.35, "end": 4.8, "text": "بله؟ کیه این وقت شب؟"},
+    {"shot": 4, "start": 2.9, "end": 6.5, "text": "سلام، تعمیرکار کولرم! برای سرویس زنگ زدم."},
+    {"shot": 5, "start": 0.95, "end": 3.85, "text": "ما که کولر نداریم!"},
+    {"shot": 5, "start": 5.45, "end": 7.4, "text": "امیر از تلفن: پس مشکل از همینه!"},
+    {"shot": 6, "start": 2.35, "end": 5.8, "text": "بابا... اون تعمیرکار نیست!"}
+  ]
+}

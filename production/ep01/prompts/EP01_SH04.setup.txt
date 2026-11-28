@@ -1,1 +1,8 @@
-References: @Amir + the AmirBedroomNight image as an ingredient.
+DIRECTOR V4 — read canonical episode and QA-GATE before using. Verify real saved refs, x1, native audio and budget before generation.
+- **Environment:** `AMIR_NIGHT` / AmirBedroomNight
+- **Visible references (select actual chips):** @Amir ([amir.png](../../../amir.png))
+- **Saved voice references:** Amir: MYTEL_AMIR_FA
+- **Continuity props (attach only if visible / needed):** AmirPhoneBlack
+- **Foreground telephone state:** `live>live`
+- **Start (0s):** Black receiver already at left ear, right hand off dial.
+- **End (8s):** Receiver at left ear, listening, awkward smile.

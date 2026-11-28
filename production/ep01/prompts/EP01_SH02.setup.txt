@@ -1,1 +1,8 @@
-References: @Amir + the AmirBedroomNight image as an ingredient.
+DIRECTOR V4 — read canonical episode and QA-GATE before using. Verify real saved refs, x1, native audio and budget before generation.
+- **Environment:** `LR_NIGHT` / LivingRoomNight
+- **Visible references (select actual chips):** @Zangi ([mr-zangi.png](../../../mr-zangi.png))؛ @Simo ([simo.png](../../../simo.png))
+- **Saved voice references:** Zangi: MYTEL_ZANGI_FA؛ Simo: MYTEL_SIMO_FA
+- **Continuity props (attach only if visible / needed):** ZangiPlain or animated Zangi, as layer dictates; same mustard hardware
+- **Foreground telephone state:** `dial>ring`
+- **Start (0s):** After an explicit brief time ellipsis, caller has finished all digits offscreen; Zangi handset on cradle, Simo beside it.
+- **End (8s):** Handset still seated; father approaching offscreen; caller hears ringback.

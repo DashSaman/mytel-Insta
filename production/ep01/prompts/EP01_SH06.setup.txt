@@ -1,1 +1,8 @@
-References: @Nosratollah, @Maliheh + the LivingRoomNight image as an ingredient.
+DIRECTOR V4 — read canonical episode and QA-GATE before using. Verify real saved refs, x1, native audio and budget before generation.
+- **Environment:** `LR_NIGHT` / LivingRoomNight
+- **Visible references (select actual chips):** @Nosratollah ([haj-nosratollah.png](../../../haj-nosratollah.png))؛ @Maliheh ([malihe.png](../../../malihe.png))
+- **Saved voice references:** Maliheh: MYTEL_MALIHEH_FA؛ Nosratollah: MYTEL_NOSRATOLLAH_FA
+- **Continuity props (attach only if visible / needed):** ZangiPlain or animated Zangi, as layer dictates; same mustard hardware
+- **Foreground telephone state:** `live>live`
+- **Start (0s):** Father with yellow receiver away from ear; Maliheh just at doorway, expecting call.
+- **End (8s):** Father still holds receiver in right hand; caller remains connected; Maliheh startled.

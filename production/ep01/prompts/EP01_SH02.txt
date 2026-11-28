@@ -1,3 +1,12 @@
-High-quality cinematic stylized 3D animated Iranian comedy, authentic late-1990s setting, vertical 9:16. Preserve the exact registered identity, facial proportions, clothing, colours, materials and voice of every attached character. Natural character animation, expressive acting, convincing comedic timing, warm cinematic lighting, correct anatomy, stable geometry. Generate native synchronized audio. The spoken dialogue is exactly the Persian text given in quotation marks, in natural Iranian Persian (Tehran accent), spoken only by the named speaker; only the speaking character moves their mouth, every other character stays silent and reacts naturally. No narrator, no extra dialogue, no translated dialogue, no music overpowering speech, no invented characters, no face morphing, no duplicate objects, no extra limbs, no modern technology, no on-screen text and no subtitles.
-
-@Amir, the young Iranian man with curly dark-brown hair, a thick black mustache and a brown quilted jacket, stands beside a vintage rotary-dial landline telephone inside the attached bedroom reference. He nervously finishes dialing, lifts the receiver, glances toward the closed bedroom door and straightens his shirt. He is excited about secretly calling Maliheh: romantic but nervous. After the ringing stops, Amir speaks quietly in his saved voice, natural Iranian Persian: «ملیحه؟ خودتی؟». Accurate lip synchronization. Rotary dialing clicks, telephone connection ambience, subtle room tone. Stable medium close-up. Exactly one human in the shot. Preserve his exact face, hair and clothing. Eight seconds.
+Vertical 9:16, 8 seconds, cinematic stylized 3D Mytel animation. Location: LivingRoomNight. Private magical object layer; no human visible or hearing objects. Keep handset/cord state; no duplicate handset. Visible cast only: @Zangi, @Simo.
+Camera: Table-level two-shot, locked.
+Opening at 0 s: After an explicit brief time ellipsis, caller has finished all digits offscreen; Zangi handset on cradle, Simo beside it.
+Action in sequence: Zangi's own mechanical bell rings; he vibrates without walking. Simo flinches once. They whisper to each other between rings; footsteps approach and they become still.
+Closing at 8 s: Handset still seated; father approaching offscreen; caller hears ringback.
+Native audio and acting targets, local clip time:
+0.1-0.9 s — SFX: mechanical bell burst.
+1.1-3.5 s — @Zangi, visible speaker says in native Iranian Persian: سیمو، شرط می‌بندی باز اون پسره‌ست؟
+3.7-4.4 s — SFX: bell burst.
+4.6-6.4 s — @Simo, visible speaker says in native Iranian Persian: خدا کنه باباش برنداره!
+6.7-7.7 s — SFX: approaching slipper footsteps.
+Use the selected saved voices. Speak only the specified Persian dialogue; only the visible speaker articulates. Listener reacts after cause, mouth closed during remote speech. Keep the same geometry, wardrobe, lighting, axis and objects. No additional characters, dialogue, caption, music, fake logo, duplicate parts or unrelated movement.

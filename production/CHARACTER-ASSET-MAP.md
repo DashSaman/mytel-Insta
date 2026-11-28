@@ -1,22 +1,15 @@
-# Google Flow character references — Season 01
-
-These seven PNG files are confirmed in the repository root on `main`. Use exact case-sensitive paths below. Do not use the old planned `assets/characters/.../hero.png` paths until migration is verified.
-
-| Character ID | Name | Verified path |
+# Google Flow characters — V4
+ 
+Authoritative [asset and voice registry](scenario-v4/ASSETS.md).
+ 
+| ID | Flow name | Root PNG |
 |---|---|---|
-| zangi | آقای زنگی | `/mr-zangi.png` |
-| simo | سیمو | `/simo.png` |
-| maliheh | ملیحه | `/malihe.png` |
-| amir | امیر | `/amir.png` |
-| nosratollah | حاج نصرت‌الله | `/haj-nosratollah.png` |
-| dokmei | خانم دکمه‌ای | `/mrs-dokmei.png` |
-| ghodrati | قدرتی | `/ghodrati.png` |
-
-## Agent instructions
-1. Read the episode file and match its character IDs against this table.
-2. Fetch only the required character PNGs from the repository root; don't rename or substitute characters.
-3. The nonhuman cast are animated telephone objects, not humans.
-4. Use a maximum of two actively moving characters per shot to limit failed generations.
-5. Environment plates listed in the manifest are not yet verified as uploaded; create and validate them before generating clips.
-6. Use 9:16, independent short clips, and edit dialogue/audio separately if Flow output is inconsistent.
-7. Existing character images are single-angle/concept references; multi-angle consistency is not guaranteed. Review a test clip before bulk generation.
+| amir | @Amir | [amir.png](../amir.png) |
+| maliheh | @Maliheh | [malihe.png](../malihe.png) |
+| nosratollah | @Nosratollah | [haj-nosratollah.png](../haj-nosratollah.png) |
+| zangi | @Zangi | [mr-zangi.png](../mr-zangi.png) |
+| simo | @Simo | [simo.png](../simo.png) |
+| dokmei | @Dokmei | [mrs-dokmei.png](../mrs-dokmei.png) |
+| ghodrati | @Ghodrati | [ghodrati.png](../ghodrati.png) |
+ 
+Seven originals remain unchanged. Verify actual saved chips and voices. Offscreen speakers voice-only, human view ordinary matching hardware, magical viewpoint animated phone. Older Amir and guest voices pending. See QA gate.

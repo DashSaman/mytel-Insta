@@ -1,0 +1,1578 @@
+[
+  {
+    "n": 1,
+    "title": "الو... فوت نکن!",
+    "context": "۱۳۷۵، شب ساعت ده؛ امیر و ملیحه قبلاً قرار تماس گذاشته‌اند.",
+    "story": "امیر برای تماس پنهانی شماره می‌گیرد، پدر ملیحه پاسخ می‌دهد و امیر بهانه تعمیر کولر می‌آورد.",
+    "exit": "پدر گوشی زرد را دور از گوش نگه داشته و از ملیحه می‌پرسد چرا منتظر تعمیرکار بوده؛ تماس هنوز وصل است.",
+    "shots": [
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>dial",
+        "camera": "Close medium, static",
+        "start": "Black rotary phone on desk, handset on cradle; Amir sitting.",
+        "action": "Amir lifts black handset with left hand to left ear, hears dial tone, turns one digit clockwise to stop with right index, releases freely. Whisper privately before connection. Continue dialing at cut; intermediate digits are omitted in editorial time ellipsis.",
+        "end": "Handset left ear, dial turning back; no destination answer.",
+        "cues": [
+          {
+            "range": "0.3-0.6",
+            "speaker": "FX",
+            "line": "handset pickup"
+          },
+          {
+            "range": "0.6-1.3",
+            "speaker": "FX",
+            "line": "dial tone, ceases at first digit"
+          },
+          {
+            "range": "1.6-2.6",
+            "speaker": "FX",
+            "line": "rotary return clicks"
+          },
+          {
+            "range": "2.7-5.9",
+            "speaker": "Amir",
+            "line": "ساعت ده شد، خدا کنه ملیحه برداره!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "dial>ring",
+        "camera": "Table-level two-shot, locked",
+        "start": "After an explicit brief time ellipsis, caller has finished all digits offscreen; Zangi handset on cradle, Simo beside it.",
+        "action": "Zangi's own mechanical bell rings; he vibrates without walking. Simo flinches once. They whisper to each other between rings; footsteps approach and they become still.",
+        "end": "Handset still seated; father approaching offscreen; caller hears ringback.",
+        "cues": [
+          {
+            "range": "0.1-0.9",
+            "speaker": "FX",
+            "line": "mechanical bell burst"
+          },
+          {
+            "range": "1.1-3.5",
+            "speaker": "Zangi",
+            "line": "سیمو، شرط می‌بندی باز اون پسره‌ست؟"
+          },
+          {
+            "range": "3.7-4.4",
+            "speaker": "FX",
+            "line": "bell burst"
+          },
+          {
+            "range": "4.6-6.4",
+            "speaker": "Simo",
+            "line": "خدا کنه باباش برنداره!"
+          },
+          {
+            "range": "6.7-7.7",
+            "speaker": "FX",
+            "line": "approaching slipper footsteps"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "ring>live",
+        "camera": "Medium at phone table",
+        "start": "Plain mustard phone matching Zangi silhouette, handset seated, ringing; father already at table.",
+        "action": "Father picks up yellow receiver with right hand, ring stops at lift, brings it to right ear, greets. Offscreen caller blows briefly; father pulls receiver slightly away, frowns, speaks, returns it to ear.",
+        "end": "Father holds yellow receiver at right ear, call connected.",
+        "cues": [
+          {
+            "range": "0.1-0.7",
+            "speaker": "FX",
+            "line": "final ring, stops on lift"
+          },
+          {
+            "range": "0.7-0.9",
+            "speaker": "FX",
+            "line": "pickup click"
+          },
+          {
+            "range": "1.2-2.7",
+            "speaker": "Nosratollah",
+            "line": "الو؟ بفرمایید!"
+          },
+          {
+            "range": "3.0-3.7",
+            "speaker": "FX",
+            "line": "breathy puff FROM receiver, not father"
+          },
+          {
+            "range": "4.1-6.2",
+            "speaker": "Nosratollah",
+            "line": "الو! فوت نکن، حرف بزن!"
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Close medium, match desk angle",
+        "start": "Black receiver already at left ear, right hand off dial.",
+        "action": "Amir freezes after hearing father, glances up, forces a smile and speaks; no re-dialing.",
+        "end": "Receiver at left ear, listening, awkward smile.",
+        "cues": [
+          {
+            "range": "1.2-5.4",
+            "speaker": "Amir",
+            "line": "سلام حاج‌آقا! تعمیرکار کولرم، برای سرویس زنگ زدم!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>live",
+        "camera": "Medium close-up, same axis",
+        "start": "Father yellow receiver at right ear.",
+        "action": "Father replies plainly; only after offscreen Amir answers does father pull receiver a little away and stare at it.",
+        "end": "Yellow receiver in right hand just away from ear; line stays connected.",
+        "cues": [
+          {
+            "range": "0.9-3.2",
+            "speaker": "Nosratollah",
+            "line": "پسرجان، ما که کولر نداریم!"
+          },
+          {
+            "range": "3.8-6.1",
+            "speaker": "Amir@phone",
+            "line": "خب پس مشکل از همینه دیگه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah",
+          "Maliheh"
+        ],
+        "call": "live>live",
+        "camera": "Stable medium two-shot at table",
+        "start": "Father with yellow receiver away from ear; Maliheh just at doorway, expecting call.",
+        "action": "Maliheh steps beside father and asks for phone; father turns to her, holding receiver away from ear, asks incredulously. She freezes; cut before answer.",
+        "end": "Father still holds receiver in right hand; caller remains connected; Maliheh startled.",
+        "cues": [
+          {
+            "range": "1.1-3.8",
+            "speaker": "Maliheh",
+            "line": "بابا گوشی رو بده، منتظر این تماس بودم!"
+          },
+          {
+            "range": "4.3-6.4",
+            "speaker": "Nosratollah",
+            "line": "تو منتظر تعمیرکار کولر بودی؟!"
+          },
+          {
+            "range": "7.2-7.8",
+            "speaker": "FX",
+            "line": "short comic sting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "title": "خواستگار یا تعمیرکار؟",
+    "context": "ادامه مستقیم تماس EP01؛ سپس فردا صبح با برش زمانی واضح.",
+    "story": "پدر برای امتحان تعمیرکار، کولر همسایه را قرض می‌گیرد و امیر را دعوت می‌کند.",
+    "exit": "پدر امیر را از صدا می‌شناسد و او را به داخل دعوت می‌کند؛ جعبه ابزار قرضی در دست امیر است.",
+    "shots": [
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>idle",
+        "camera": "Medium close-up, match EP01 ending",
+        "start": "Father holds yellow receiver away from ear; daughter out of frame.",
+        "action": "Father raises receiver to right ear, challenges caller to visit tomorrow, then seats receiver on cradle after reply is implied; no dialing.",
+        "end": "Yellow receiver seated; call ended.",
+        "cues": [
+          {
+            "range": "0.8-4.7",
+            "speaker": "Nosratollah",
+            "line": "فردا بیا! از همسایه کولر قرض می‌گیرم."
+          },
+          {
+            "range": "5.5-5.9",
+            "speaker": "FX",
+            "line": "handset hang-up click"
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium, same desk",
+        "start": "Black receiver at left ear at far-end hangup; no active call.",
+        "action": "Amir hears end of call, lowers and seats black receiver, rubs forehead, whispers his dilemma.",
+        "end": "Black handset seated; Amir worried.",
+        "cues": [
+          {
+            "range": "0.2-0.5",
+            "speaker": "FX",
+            "line": "remote disconnect click"
+          },
+          {
+            "range": "1.8-2.1",
+            "speaker": "FX",
+            "line": "local hang-up"
+          },
+          {
+            "range": "2.8-5.4",
+            "speaker": "Amir",
+            "line": "من حتی نمی‌دونم کولر از کجا باز می‌شه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Table two-shot",
+        "start": "Both alone, Zangi handset seated.",
+        "action": "Simo coils into a tiny knot from excitement; Zangi glances toward hallway; no real telephone ring.",
+        "end": "Simo relaxed beside Zangi, handset seated.",
+        "cues": [
+          {
+            "range": "1.1-3.4",
+            "speaker": "Simo",
+            "line": "دروغش از سیم من درازتر شد!"
+          },
+          {
+            "range": "4.2-6.0",
+            "speaker": "Zangi",
+            "line": "فردا دیگه دیدنیه!"
+          }
+        ]
+      },
+      {
+        "location": "ENT_DAY",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium doorway",
+        "start": "Next morning editorial time card; father at inside of entrance, borrowed portable evaporative cooler visible deeper inside, unplugged.",
+        "action": "Father hears doorbell (not phone), opens door inward, looks out.",
+        "end": "Door open; father looks toward visitor.",
+        "cues": [
+          {
+            "range": "0.5-1.1",
+            "speaker": "FX",
+            "line": "house doorbell"
+          },
+          {
+            "range": "2.1-3.1",
+            "speaker": "Nosratollah",
+            "line": "بفرما، بفرما!"
+          }
+        ]
+      },
+      {
+        "location": "ENT_DAY",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Reverse medium at doorstep",
+        "start": "Same open door, Amir outside with closed metal toolbox in right hand.",
+        "action": "Amir smiles nervously and raises toolbox slightly to show it; no walk into house yet.",
+        "end": "Toolbox right hand; he faces father inside.",
+        "cues": [
+          {
+            "range": "1.4-4.4",
+            "speaker": "Amir",
+            "line": "سلام حاج‌آقا، برای همون کولر اومدم."
+          }
+        ]
+      },
+      {
+        "location": "ENT_DAY",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Stable two-shot on door axis",
+        "start": "Father inside facing Amir outside, toolbox right hand.",
+        "action": "Father studies Amir's face, recognizes his voice, steps aside and gestures in; Amir swallows nervously.",
+        "end": "Door open, father beckoning, Amir ready to enter with closed toolbox.",
+        "cues": [
+          {
+            "range": "1.3-4.4",
+            "speaker": "Nosratollah",
+            "line": "صدات آشناست... بیا ببینم استاد!"
+          },
+          {
+            "range": "6.7-7.4",
+            "speaker": "FX",
+            "line": "small comic sting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "title": "آچار فرانسه عاشق",
+    "context": "همان صبح؛ چند لحظه بعد از ورود، کولر سالمِ قرضی برای آزمایش روی زمین است.",
+    "story": "امیر نقش تعمیرکار بازی می‌کند؛ باد کولر کلاه پدر را می‌برد و نامه از جعبه ابزار پیدا می‌شود.",
+    "exit": "نامه تاخورده از جعبه بیرون افتاده؛ پدر آن را برداشته و هنوز باز نکرده است.",
+    "shots": [
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Amir",
+          "Nosratollah"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot",
+        "start": "Amir kneels beside closed toolbox and unplugged borrowed portable cooler; father wearing cap stands nearby.",
+        "action": "Amir opens toolbox and confidently takes out one wrench; father points to cooler.",
+        "end": "Toolbox open on carpet, wrench in Amir's right hand.",
+        "cues": [
+          {
+            "range": "1.3-3.5",
+            "speaker": "Nosratollah",
+            "line": "این کولر مال همسایه‌ست، مواظب باش!"
+          },
+          {
+            "range": "4.1-5.8",
+            "speaker": "Amir",
+            "line": "چشم، تخصصمه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Close insert, hands and cooler",
+        "start": "Cooler unplugged, wrench in right hand.",
+        "action": "Amir examines exterior grille, taps casing with wrench, realizes no obvious fault and puts wrench back in open toolbox. Do not open electrical parts.",
+        "end": "Wrench in toolbox, cooler unplugged.",
+        "cues": [
+          {
+            "range": "1.5-3.8",
+            "speaker": "Amir",
+            "line": "خب... معلومه مشکل از کجاست!"
+          },
+          {
+            "range": "4.5-5.1",
+            "speaker": "FX",
+            "line": "light metal clink"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Maliheh",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium side angle",
+        "start": "Amir beside intact cooler and open toolbox; Maliheh at doorway.",
+        "action": "Maliheh gestures at unplugged power cord and whispers; Amir nods and turns to the normal external power switch. Cut before plugging in.",
+        "end": "Amir beside normal controls; Maliheh steps back.",
+        "cues": [
+          {
+            "range": "1.1-3.0",
+            "speaker": "Maliheh",
+            "line": "اول باید روشنش کنی، استاد!"
+          },
+          {
+            "range": "4.0-5.2",
+            "speaker": "Amir",
+            "line": "خودم می‌دونم!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium reaction",
+        "start": "Editorial cut: cooler safely plugged and running on high by normal control, father standing in airflow, cap on head.",
+        "action": "Airflow blows cap off father's head onto carpet beside toolbox. Father grabs at empty head after cap falls.",
+        "end": "Cap on carpet near open toolbox; father startled.",
+        "cues": [
+          {
+            "range": "0.2-2.4",
+            "speaker": "FX",
+            "line": "fan wind then cap landing"
+          },
+          {
+            "range": "3.3-5.8",
+            "speaker": "Nosratollah",
+            "line": "داداش کولر خواستم، طوفان نه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Close object two-shot, humans out of frame",
+        "start": "Zangi and Simo alone in table crop; fan audible offscreen.",
+        "action": "Zangi watches offscreen, amused; Simo chuckles with mouth closed after Zangi's line.",
+        "end": "Objects still on table.",
+        "cues": [
+          {
+            "range": "1.2-4.1",
+            "speaker": "Zangi",
+            "line": "قلبش رو درست نکرد، کولر رو هم به جونمون انداخت!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Low medium at toolbox",
+        "start": "Fan safely switched off during cut; cap on carpet beside open toolbox; folded cream letter still tucked inside toolbox under tools; Amir bends toward cap.",
+        "action": "Amir reaches toward cap and accidentally nudges the open toolbox with his knee; a folded cream letter slides out from UNDER THE TOOLS onto the carpet. Father picks it up before Amir can touch it. The cap stays separate.",
+        "end": "Father holds folded unopened letter taken from toolbox; Amir frozen; toolbox open; cap still on carpet.",
+        "cues": [
+          {
+            "range": "1.3-1.9",
+            "speaker": "FX",
+            "line": "paper slip"
+          },
+          {
+            "range": "3.2-5.0",
+            "speaker": "Nosratollah",
+            "line": "این دیگه چه قطعه‌ایه؟"
+          },
+          {
+            "range": "6.7-7.5",
+            "speaker": "FX",
+            "line": "short sting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "title": "نامه ممنوعه",
+    "context": "همان روز، ادامه مستقیم پایان EP03؛ کولر خاموش است.",
+    "story": "پدر نامه بی‌نام را می‌خواند؛ امیر ادعا می‌کند مخاطب نامه کولر است.",
+    "exit": "پدر مخاطب نامه را نمی‌داند اما مشکوک است؛ نامه را نزد خود نگه می‌دارد، امیر می‌رود.",
+    "shots": [
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium at carpet",
+        "start": "Father holds folded cream letter; Amir beside open toolbox.",
+        "action": "Father unfolds letter and reads first line aloud; Amir freezes, hands empty.",
+        "end": "Letter open in father's hands; Amir still.",
+        "cues": [
+          {
+            "range": "1.6-4.0",
+            "speaker": "Nosratollah",
+            "line": "نوشته: عزیزترین موجود زندگیمی!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Close-up from same axis",
+        "start": "Amir glances at letter offscreen; cooler off behind him.",
+        "action": "Amir points awkwardly toward cooler, then retracts hand.",
+        "end": "Amir looks toward father.",
+        "cues": [
+          {
+            "range": "1.4-4.2",
+            "speaker": "Amir",
+            "line": "این... مربوط به کارمه حاج‌آقا!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot",
+        "start": "Father holds open letter; Amir facing him.",
+        "action": "Father looks up and asks; Amir blurts answer after short pause.",
+        "end": "Father holds letter at chest; Amir embarrassed.",
+        "cues": [
+          {
+            "range": "0.8-3.4",
+            "speaker": "Nosratollah",
+            "line": "عزیزترین موجود زندگیت کیه؟"
+          },
+          {
+            "range": "4.1-5.0",
+            "speaker": "Amir",
+            "line": "کولر!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Close reaction at doorway",
+        "start": "Maliheh listens unseen by father, behind doorway.",
+        "action": "She suppresses laughter then turns anxious when father rustles letter; whispers to herself.",
+        "end": "Maliheh hidden at doorway, worried.",
+        "cues": [
+          {
+            "range": "2.0-4.4",
+            "speaker": "Maliheh",
+            "line": "وای، فقط اسم منو نگفته باشه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Zangi"
+        ],
+        "call": "idle>idle",
+        "camera": "Close on object, no humans",
+        "start": "Zangi on table, handset seated.",
+        "action": "Zangi raises eyebrow and looks toward offscreen cooler, amused.",
+        "end": "Zangi still on table.",
+        "cues": [
+          {
+            "range": "1.4-4.2",
+            "speaker": "Zangi",
+            "line": "تا حالا ندیده بودم کسی عاشق کولر بشه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAY",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium at same spot",
+        "start": "Father with letter, Amir beside toolbox.",
+        "action": "Father folds and pockets letter. Amir closes toolbox and stands; father warns him.",
+        "end": "Letter in father's pocket, toolbox closed, Amir preparing to leave.",
+        "cues": [
+          {
+            "range": "1.1-4.4",
+            "speaker": "Nosratollah",
+            "line": "این نامه پیش من می‌مونه؛ بعداً حرف می‌زنیم."
+          },
+          {
+            "range": "5.3-5.8",
+            "speaker": "FX",
+            "line": "toolbox latch"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "title": "خط اشغاله!",
+    "context": "همان شب، امیر به خانه خود برگشته و قرار تماس دوباره دارد؛ پدر قبلاً به دوستش زنگ زده است.",
+    "story": "مکالمه طولانی پدر خط تک‌خطه را مشغول می‌کند و امیر مجبور می‌شود به کوچه بیاید.",
+    "exit": "امیر در کوچه زیر پنجره خانه ملیحه ایستاده؛ مکالمه پدر تمام و خط آزاد شده است.",
+    "shots": [
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>live",
+        "camera": "Medium at table",
+        "start": "Father already on a separate outgoing call, yellow handset right ear; no ring.",
+        "action": "Father comfortably talks to friend about prices, laughs, refuses to end yet.",
+        "end": "Father remains connected.",
+        "cues": [
+          {
+            "range": "1.0-4.1",
+            "speaker": "Nosratollah",
+            "line": "حالا صبر کن، قیمت دیروزو نگفتم!"
+          }
+        ],
+        "timeJump": "NEW_CALL_ELLIPSIS: evening after EP04; father initiated a different outgoing call offscreen (lift, dial tone, dial, ringback, answer), now connected. Not the earlier call."
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>busy",
+        "camera": "Medium at desk",
+        "start": "Father's call still active offscreen; Amir's black handset seated.",
+        "action": "Amir lifts handset, hears dial tone, turns one visible final digit after editorial ellipsis; hears busy signal instead of ringback, grimaces.",
+        "end": "Black handset at left ear; destination busy; no incoming bell at family house.",
+        "cues": [
+          {
+            "range": "0.2-0.7",
+            "speaker": "FX",
+            "line": "pickup"
+          },
+          {
+            "range": "0.7-1.1",
+            "speaker": "FX",
+            "line": "dial tone"
+          },
+          {
+            "range": "1.2-2.7",
+            "speaker": "FX",
+            "line": "rotary clicks, intermediate digits omitted"
+          },
+          {
+            "range": "3.0-4.5",
+            "speaker": "FX",
+            "line": "busy cadence"
+          },
+          {
+            "range": "5.1-6.7",
+            "speaker": "Amir",
+            "line": "باز اشغاله!"
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "busy>live",
+        "camera": "Medium continuation",
+        "start": "Amir holding black handset listening to busy; father's unrelated call remains live.",
+        "action": "Amir places handset on cradle, stands, grabs his jacket from chair, leaves frame.",
+        "end": "Amir's black phone idle, father still connected offscreen.",
+        "cues": [
+          {
+            "range": "0.2-0.7",
+            "speaker": "FX",
+            "line": "last busy pulse"
+          },
+          {
+            "range": "0.8-1.1",
+            "speaker": "FX",
+            "line": "hang-up click"
+          },
+          {
+            "range": "2.2-4.4",
+            "speaker": "Amir",
+            "line": "خودم می‌رم ببینم چه خبره!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "live>live",
+        "camera": "Tight table-level object two-shot; all humans out of frame",
+        "start": "Father's unrelated outgoing call remains live offscreen, yellow handset absent from cradle; Simo beside slack yellow handset cord.",
+        "action": "In the private magical layer, Simo catches one coil on slack handset cord, gently releases it without tugging or dropping the call. Zangi complains; Simo nods. Father and Maliheh are NOT visible and cannot hear them.",
+        "end": "Simo free of handset cord; yellow handset still off cradle, father remains connected offscreen.",
+        "cues": [
+          {
+            "range": "0.8-3.7",
+            "speaker": "Zangi",
+            "line": "خط رو اشغال نکرده، مصادره کرده!"
+          },
+          {
+            "range": "4.2-6.3",
+            "speaker": "Simo",
+            "line": "ملیحه داره دق می‌کنه!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>idle",
+        "camera": "Same medium",
+        "start": "Father still talking with friend.",
+        "action": "Father says goodbye and seats handset on cradle; he leaves table.",
+        "end": "Yellow handset seated, line free.",
+        "cues": [
+          {
+            "range": "1.0-3.7",
+            "speaker": "Nosratollah",
+            "line": "قربونت، باشه فردا حرف می‌زنیم."
+          },
+          {
+            "range": "4.6-5.0",
+            "speaker": "FX",
+            "line": "hang-up click"
+          }
+        ]
+      },
+      {
+        "location": "STREET_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium exterior, stable",
+        "start": "Amir wearing jacket stands beneath family home's lit window after a short travel ellipsis.",
+        "action": "He checks window, then looks toward the doorway at approaching footsteps.",
+        "end": "Amir still under window; father approaching offscreen.",
+        "cues": [
+          {
+            "range": "1.4-3.8",
+            "speaker": "Amir",
+            "line": "حالا فقط خود ملیحه بیاد دم پنجره!"
+          },
+          {
+            "range": "5.7-7.2",
+            "speaker": "FX",
+            "line": "approaching footsteps"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "title": "دو نفر، یک راز",
+    "context": "ادامه مستقیم کوچه؛ سپس پدر به خانه برمی‌گردد.",
+    "story": "امیر بهانه اتوبوس می‌آورد و پس از رفتن او تماس ناشناس درباره امیر می‌رسد.",
+    "exit": "تماس ناشناس وصل است؛ پدر گوشی زرد را به گوش دارد و ملیحه صدای صحبت پدر را می‌شنود.",
+    "shots": [
+      {
+        "location": "STREET_NIGHT",
+        "cast": [
+          "Amir",
+          "Nosratollah"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot, same exterior",
+        "start": "Amir below window; father arrives from house doorway.",
+        "action": "Father stops one step away and asks; Amir straightens jacket.",
+        "end": "Father faces Amir, both stationary.",
+        "cues": [
+          {
+            "range": "1.1-3.8",
+            "speaker": "Nosratollah",
+            "line": "این وقت شب زیر پنجره چی کار می‌کنی؟"
+          },
+          {
+            "range": "4.5-5.9",
+            "speaker": "Amir",
+            "line": "منتظر اتوبوسم!"
+          }
+        ]
+      },
+      {
+        "location": "STREET_NIGHT",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Stable reverse two-shot",
+        "start": "Both in same positions.",
+        "action": "Father points down quiet residential alley; Amir glances toward empty street and gives absurd excuse.",
+        "end": "Amir takes one step away, father watches.",
+        "cues": [
+          {
+            "range": "0.9-2.8",
+            "speaker": "Nosratollah",
+            "line": "اینجا که ایستگاه نیست!"
+          },
+          {
+            "range": "3.4-6.1",
+            "speaker": "Amir",
+            "line": "شاید اتوبوس راهشو گم کرده!"
+          }
+        ]
+      },
+      {
+        "location": "STREET_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium, same axis",
+        "start": "Amir a step away, father out of crop.",
+        "action": "Amir waves awkwardly and walks out down alley; father does not chase.",
+        "end": "Alley empty except departing Amir at edge.",
+        "cues": [
+          {
+            "range": "1.1-3.2",
+            "speaker": "Amir",
+            "line": "شب بخیر حاج‌آقا!"
+          },
+          {
+            "range": "4.0-7.2",
+            "speaker": "FX",
+            "line": "footsteps recede"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>ring",
+        "camera": "Table close two-shot",
+        "start": "After father returns indoors offscreen; Zangi seated, line idle.",
+        "action": "A new caller has dialed offscreen; mechanical bell begins. Simo looks at Zangi; no caller ID. Zangi watches doorway.",
+        "end": "Handset seated; new call ringing.",
+        "cues": [
+          {
+            "range": "0.5-1.4",
+            "speaker": "FX",
+            "line": "bell burst"
+          },
+          {
+            "range": "1.8-4.0",
+            "speaker": "Simo",
+            "line": "باز همون پسره‌ست؟"
+          },
+          {
+            "range": "4.4-5.9",
+            "speaker": "Zangi",
+            "line": "از کجا بدونم؟"
+          },
+          {
+            "range": "6.6-7.4",
+            "speaker": "FX",
+            "line": "bell burst"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "ring>live",
+        "camera": "Medium at table",
+        "start": "Plain mustard phone ringing, father beside table.",
+        "action": "Father lifts yellow receiver right hand, bell stops, listens.",
+        "end": "Yellow receiver right ear; call live.",
+        "cues": [
+          {
+            "range": "0.1-0.6",
+            "speaker": "FX",
+            "line": "final ring"
+          },
+          {
+            "range": "0.6-0.9",
+            "speaker": "FX",
+            "line": "pickup"
+          },
+          {
+            "range": "1.2-2.1",
+            "speaker": "Nosratollah",
+            "line": "الو؟"
+          },
+          {
+            "range": "2.7-5.8",
+            "speaker": "Parvin@phone",
+            "line": "سلام حاج‌آقا، باید درباره امیر حرف بزنم."
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah",
+          "Maliheh"
+        ],
+        "call": "live>live",
+        "camera": "Medium two-shot from doorway",
+        "start": "Father yellow receiver at right ear; Maliheh at doorway behind him.",
+        "action": "Father reacts to the name, asks a question; Maliheh notices and stops at threshold.",
+        "end": "Father still listening; daughter anxious; call remains connected.",
+        "cues": [
+          {
+            "range": "1.3-3.5",
+            "speaker": "Nosratollah",
+            "line": "امیر؟ مگه چی شده؟"
+          },
+          {
+            "range": "6.8-7.5",
+            "speaker": "FX",
+            "line": "short suspense sting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "title": "کی پشت خط بود؟",
+    "context": "ادامه مستقیم تماس ناشناس EP06؛ زن پشت خط پروین، آشنای قدیمی خانواده است.",
+    "story": "تماس‌گیرنده از سفر فردای امیر می‌گوید، ملیحه از گفته پدر نگران می‌شود.",
+    "exit": "پدر تماس را تمام کرده؛ ملیحه فقط می‌داند امیر فردا می‌رود و دلیل را اشتباه برداشت می‌کند.",
+    "shots": [
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>live",
+        "camera": "Close-up, receiver right ear",
+        "start": "Father already listening, Maliheh offscreen at doorway.",
+        "action": "Father listens to Parvin and repeats the key words aloud in disbelief; no ring.",
+        "end": "Father receiver right ear; worried.",
+        "cues": [
+          {
+            "range": "0.8-3.4",
+            "speaker": "Parvin@phone",
+            "line": "امیر فردا صبح از تهران می‌ره."
+          },
+          {
+            "range": "4.0-5.9",
+            "speaker": "Nosratollah",
+            "line": "فردا از تهران می‌ره؟!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "live>live",
+        "camera": "Close reaction at doorway",
+        "start": "Maliheh has heard father's repetition, not remote voice directly.",
+        "action": "She looks shocked and whispers to herself, stepping back from doorway.",
+        "end": "Maliheh anxious, still in doorway.",
+        "cues": [
+          {
+            "range": "1.6-4.0",
+            "speaker": "Maliheh",
+            "line": "فردا؟ چرا به من نگفت؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "live>idle",
+        "camera": "Medium at table",
+        "start": "Father still connected.",
+        "action": "He asks reason, hears short remote response, says goodbye with gesture and hangs up.",
+        "end": "Yellow handset seated; call ended.",
+        "cues": [
+          {
+            "range": "0.6-2.2",
+            "speaker": "Nosratollah",
+            "line": "برای چی می‌ره؟"
+          },
+          {
+            "range": "2.9-5.2",
+            "speaker": "Parvin@phone",
+            "line": "بهتره خودش براتون بگه."
+          },
+          {
+            "range": "6.5-6.9",
+            "speaker": "FX",
+            "line": "hang-up click"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Table two-shot, humans absent",
+        "start": "Father has left table; Zangi handset seated.",
+        "action": "Simo leans toward Zangi, asks what he heard. Zangi shrugs helplessly.",
+        "end": "Both remain by telephone.",
+        "cues": [
+          {
+            "range": "1.0-3.0",
+            "speaker": "Simo",
+            "line": "تو همه‌چی رو شنیدی؟"
+          },
+          {
+            "range": "3.7-5.6",
+            "speaker": "Zangi",
+            "line": "جز قسمت مهمشو!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium at doorway",
+        "start": "Maliheh returns after father leaves table; phone idle.",
+        "action": "She stands near telephone, looks toward hallway, decides to speak to Amir later.",
+        "end": "Maliheh by table; handset seated.",
+        "cues": [
+          {
+            "range": "1.3-4.2",
+            "speaker": "Maliheh",
+            "line": "تا خودش نگه باور نمی‌کنم."
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>ring",
+        "camera": "Close reaction and phone edge",
+        "start": "Maliheh waits beside ordinary yellow phone, idle.",
+        "action": "A different call starts after Amir dials offscreen; she reaches toward handset but does not lift it until next episode.",
+        "end": "Hand hovers over ringing handset; new call unanswered.",
+        "cues": [
+          {
+            "range": "0.7-1.5",
+            "speaker": "FX",
+            "line": "mechanical ring"
+          },
+          {
+            "range": "2.0-4.4",
+            "speaker": "Maliheh",
+            "line": "نکنه خودشه؟"
+          },
+          {
+            "range": "5.5-6.4",
+            "speaker": "FX",
+            "line": "second ring"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "title": "فردا می‌ره؟",
+    "context": "ادامه مستقیم زنگ EP07؛ امیر تماس گرفته و ملیحه جواب می‌دهد.",
+    "story": "ملیحه از سفر برداشت اشتباه می‌کند؛ امیر فرصت توضیح کامل پیدا نمی‌کند.",
+    "exit": "ملیحه گوشی را گذاشته؛ امیر در سمت خودش هنوز چند لحظه با گوشی بی‌پاسخ مانده است.",
+    "shots": [
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "ring>live",
+        "camera": "Medium at table",
+        "start": "Hand hovering over ringing ordinary yellow handset.",
+        "action": "Maliheh lifts receiver with left hand to left ear; bell stops on pickup. She recognizes Amir's voice.",
+        "end": "Yellow handset left ear; call live.",
+        "cues": [
+          {
+            "range": "0.1-0.6",
+            "speaker": "FX",
+            "line": "last ring then pickup"
+          },
+          {
+            "range": "1.1-2.2",
+            "speaker": "Maliheh",
+            "line": "الو؟"
+          },
+          {
+            "range": "2.9-4.7",
+            "speaker": "Amir@phone",
+            "line": "ملیحه، خودتی؟"
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Medium at desk",
+        "start": "Amir already holding black receiver left ear after offscreen completed dialing.",
+        "action": "He smiles then grows serious, speaks briefly about leaving tomorrow.",
+        "end": "Receiver stays left ear.",
+        "cues": [
+          {
+            "range": "1.1-4.1",
+            "speaker": "Amir",
+            "line": "یه چیزی هست باید بهت بگم. فردا می‌رم."
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "live>live",
+        "camera": "Close-up",
+        "start": "Maliheh holds yellow receiver left ear, worried.",
+        "action": "She stiffens at sentence and asks whether he is leaving her.",
+        "end": "Receiver left ear; tears held back.",
+        "cues": [
+          {
+            "range": "1.1-4.1",
+            "speaker": "Maliheh",
+            "line": "یعنی می‌خوای بری و منو تنها بذاری؟"
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Close-up, match SH02",
+        "start": "Amir receiver left ear, anxious.",
+        "action": "He shakes head and tries explaining a job opportunity; pauses because she interrupts from offscreen.",
+        "end": "Amir left receiver at ear, mouth closed after interruption.",
+        "cues": [
+          {
+            "range": "0.8-3.4",
+            "speaker": "Amir",
+            "line": "نه! یه فرصت کاریه، بذار توضیح بدم."
+          },
+          {
+            "range": "4.0-5.5",
+            "speaker": "Maliheh@phone",
+            "line": "دیگه توضیح نده!"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "live>idle",
+        "camera": "Medium at table",
+        "start": "Maliheh holding yellow receiver left ear.",
+        "action": "She says one hurt sentence and seats receiver firmly; no further ringing.",
+        "end": "Yellow handset seated; Maliheh walks out of crop.",
+        "cues": [
+          {
+            "range": "1.1-3.3",
+            "speaker": "Maliheh",
+            "line": "کاش زودتر بهم گفته بودی."
+          },
+          {
+            "range": "4.4-4.8",
+            "speaker": "FX",
+            "line": "hang-up click"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi"
+        ],
+        "call": "idle>idle",
+        "camera": "Close on Zangi, no humans",
+        "start": "Maliheh gone; Zangi handset on cradle.",
+        "action": "Zangi looks at receiver sadly and then at doorway.",
+        "end": "Zangi silent, line idle.",
+        "cues": [
+          {
+            "range": "1.5-4.5",
+            "speaker": "Zangi",
+            "line": "سوءتفاهم از پشت خط هم رد می‌شه!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "title": "سه زنگ و دل‌شکستگی",
+    "context": "همان شب؛ پس از تماس قبلی امیر نامه‌ای را از زیر در خانه ملیحه رسانده و به خانه خودش برگشته است (برش زمانی مشخص). ملیحه پاکت را یافته و امیر دوباره تماس می‌گیرد.",
+    "story": "سه نوبت زنگ یک تماس بی‌پاسخ؛ ملیحه نامه‌ای را که امیر پیش از تماس رسانده می‌خواند.",
+    "exit": "ملیحه می‌فهمد سفر موقتی و کاری است؛ تصمیم دارد صبح پاسخ تماس او را بدهد.",
+    "shots": [
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>dial",
+        "camera": "Medium at desk",
+        "start": "Black handset seated after previous call; Amir sitting.",
+        "action": "He lifts handset, hears dial tone, begins rotary dialing one visible digit; omit remaining digits by next cut.",
+        "end": "Black receiver left ear; dialing underway.",
+        "cues": [
+          {
+            "range": "0.3-0.6",
+            "speaker": "FX",
+            "line": "pickup"
+          },
+          {
+            "range": "0.6-1.1",
+            "speaker": "FX",
+            "line": "dial tone"
+          },
+          {
+            "range": "1.2-2.5",
+            "speaker": "FX",
+            "line": "rotary return"
+          },
+          {
+            "range": "3.1-5.5",
+            "speaker": "Amir",
+            "line": "فقط این دفعه جواب بده..."
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "dial>ring",
+        "camera": "Table close two-shot",
+        "start": "After dialing ellipsis, Zangi handset seated; no humans.",
+        "action": "Two spaced bell bursts; Simo counts silently with fingers between them. No pickup.",
+        "end": "Handset seated; same call still ringing.",
+        "cues": [
+          {
+            "range": "0.3-1.3",
+            "speaker": "FX",
+            "line": "ring burst one"
+          },
+          {
+            "range": "2.0-3.0",
+            "speaker": "Simo",
+            "line": "یک..."
+          },
+          {
+            "range": "4.2-5.2",
+            "speaker": "FX",
+            "line": "ring burst two"
+          },
+          {
+            "range": "5.7-6.6",
+            "speaker": "Simo",
+            "line": "دو..."
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "ring>ring",
+        "camera": "Medium at table",
+        "start": "Plain yellow handset ringing; Maliheh seated nearby holding sealed cream envelope which Amir slipped under the entrance door earlier during the explicit time ellipsis.",
+        "action": "Third ring. She looks at handset, hesitates but does not touch it; turns to envelope.",
+        "end": "Receiver still seated; envelope in her hands.",
+        "cues": [
+          {
+            "range": "0.4-1.4",
+            "speaker": "FX",
+            "line": "third ring burst"
+          },
+          {
+            "range": "2.2-4.9",
+            "speaker": "Maliheh",
+            "line": "اول ببینم چی نوشته..."
+          }
+        ]
+      },
+      {
+        "location": "AMIR_NIGHT",
+        "cast": [
+          "Amir"
+        ],
+        "call": "ring>idle",
+        "camera": "Close medium",
+        "start": "Black handset left ear; call unanswered, ringback audible.",
+        "action": "After final ringback, Amir sighs and puts handset down; caller abandons attempt.",
+        "end": "Black handset seated; remote bell stops.",
+        "cues": [
+          {
+            "range": "0.2-1.1",
+            "speaker": "FX",
+            "line": "ringback"
+          },
+          {
+            "range": "1.7-3.8",
+            "speaker": "Amir",
+            "line": "باشه، صبح دوباره زنگ می‌زنم."
+          },
+          {
+            "range": "4.7-5.0",
+            "speaker": "FX",
+            "line": "hang-up"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Close object two-shot",
+        "start": "Call has ended, handset seated, Maliheh out of crop.",
+        "action": "Simo lowers counting hand and jokes to Zangi, who looks disappointed.",
+        "end": "Both still at table.",
+        "cues": [
+          {
+            "range": "1.0-4.0",
+            "speaker": "Simo",
+            "line": "سه بار زنگ زد؛ عاشقه یا تعمیرکاره؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_NIGHT",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium close at sofa",
+        "start": "Maliheh opens envelope containing a short note, text not legible in generated image.",
+        "action": "She reads aloud the key sentence, realizes her mistake; folds note and looks at telephone.",
+        "end": "Note folded in her hand; hopeful.",
+        "cues": [
+          {
+            "range": "1.1-4.4",
+            "speaker": "Maliheh",
+            "line": "نوشته فقط برای کار می‌ره، برمی‌گرده!"
+          },
+          {
+            "range": "5.0-6.4",
+            "speaker": "Maliheh",
+            "line": "خدایا..."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "title": "آخرین تماس",
+    "context": "فردا سحر؛ ملیحه فهمیده سفر کاری و موقتی است، امیر آماده حرکت.",
+    "story": "تماس آشتی پیش از سفر؛ سیمو ناخواسته کابل خطِ دیواری را شل می‌کند و مکالمه قطع می‌شود.",
+    "exit": "خط خانه ملیحه قطع شده، گوشی زرد روی پایه گذاشته می‌شود؛ امیر فرصت گفتن زمان بازگشت را ندارد.",
+    "shots": [
+      {
+        "location": "AMIR_DAWN",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>dial",
+        "camera": "Medium at desk",
+        "start": "Same black rotary phone seated; small closed travel bag by door, dawn lighting.",
+        "action": "Amir lifts receiver left hand, listens for dial tone, dials one visible digit with right hand; omit middle digits by next cut.",
+        "end": "Receiver left ear; dialing underway.",
+        "cues": [
+          {
+            "range": "0.3-0.6",
+            "speaker": "FX",
+            "line": "pickup"
+          },
+          {
+            "range": "0.6-1.2",
+            "speaker": "FX",
+            "line": "dial tone"
+          },
+          {
+            "range": "1.3-2.5",
+            "speaker": "FX",
+            "line": "rotary return"
+          },
+          {
+            "range": "3.1-5.8",
+            "speaker": "Amir",
+            "line": "قبل رفتن باید باهاش حرف بزنم."
+          }
+        ]
+      },
+      {
+        "location": "LR_DAWN",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "dial>ring",
+        "camera": "Medium at table",
+        "start": "After dialing ellipsis, ordinary yellow phone begins to ring; Maliheh beside it holding note.",
+        "action": "She puts note down, looks relieved, reaches toward receiver. Do not lift until next shot.",
+        "end": "Hand over seated receiver; ringing.",
+        "cues": [
+          {
+            "range": "0.4-1.3",
+            "speaker": "FX",
+            "line": "mechanical bell"
+          },
+          {
+            "range": "2.1-4.3",
+            "speaker": "Maliheh",
+            "line": "این بار جواب می‌دم!"
+          },
+          {
+            "range": "5.3-6.1",
+            "speaker": "FX",
+            "line": "bell burst"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAWN",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "ring>live",
+        "camera": "Close medium at same table",
+        "start": "Yellow handset seated, ringing; her hand over it.",
+        "action": "She lifts receiver left hand to left ear; ring stops; apologizes. Amir hears her through line.",
+        "end": "Yellow handset left ear; call connected.",
+        "cues": [
+          {
+            "range": "0.1-0.5",
+            "speaker": "FX",
+            "line": "last ring, stop at pickup"
+          },
+          {
+            "range": "0.5-0.8",
+            "speaker": "FX",
+            "line": "pickup"
+          },
+          {
+            "range": "1.3-4.8",
+            "speaker": "Maliheh",
+            "line": "الو امیر؟ نامه‌تو خوندم، ببخشید."
+          }
+        ]
+      },
+      {
+        "location": "AMIR_DAWN",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Close medium at desk",
+        "start": "Amir black receiver left ear, travel bag by door.",
+        "action": "He smiles in relief, begins to explain return; no ring, no dial.",
+        "end": "Receiver left ear, mid-conversation.",
+        "cues": [
+          {
+            "range": "0.8-4.0",
+            "speaker": "Amir",
+            "line": "قربونت برم، سفرم کوتاهه. برمی‌گردم..."
+          }
+        ]
+      },
+      {
+        "location": "LR_DAWN",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "live>dead",
+        "camera": "Low close on floor/table edge, humans out of crop",
+        "start": "Call live; ordinary wall line plug visibly seated at low jack, Simo separate from handset cord.",
+        "action": "Simo stumbles on the loose slack of the actual wall-line cable, plug slips OUT of wall jack. Zangi reacts; do not unplug power or handset cord. No human sees magical action.",
+        "end": "Line plug disconnected; both shocked; call drops.",
+        "cues": [
+          {
+            "range": "0.6-2.0",
+            "speaker": "Zangi",
+            "line": "این بار گره نزن!"
+          },
+          {
+            "range": "2.4-3.1",
+            "speaker": "FX",
+            "line": "plug slips free, call audio cuts"
+          },
+          {
+            "range": "3.6-5.5",
+            "speaker": "Simo",
+            "line": "دیر گفتی!"
+          }
+        ]
+      },
+      {
+        "location": "LR_DAWN",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "dead>dead",
+        "camera": "Medium at table",
+        "start": "Maliheh holding yellow receiver left ear; dead line, plug disconnected out of crop.",
+        "action": "She calls into dead receiver, hears no response, places receiver down and looks at phone anxiously.",
+        "end": "Handset seated; wall line still disconnected.",
+        "cues": [
+          {
+            "range": "1.1-3.6",
+            "speaker": "Maliheh",
+            "line": "امیر؟ الو؟ صدامو داری؟"
+          },
+          {
+            "range": "5.3-5.7",
+            "speaker": "FX",
+            "line": "hang-up click"
+          }
+        ]
+      }
+    ]
+  }
+]

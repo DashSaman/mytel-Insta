@@ -1,0 +1,1409 @@
+[
+  {
+    "n": 21,
+    "title": "خواستگاری تلفنی",
+    "context": "چند روز بعد، مراسم خواستگاری؛ امیر شماره خانه میزبان را برای تماس کاری اضطراری همان عصر به دفتر داده است (این نکته برای بیننده در EP22 روشن می‌شود).",
+    "story": "تماس یک زن از دفتر کاری امیر سوءتفاهم ایجاد می‌کند؛ ملیحه منتظر توضیح می‌ماند.",
+    "exit": "امیر گوشی را روی پایه گذاشته و ملیحه منتظر توضیح درباره تماس زن ناشناس است؛ پدر هم خارج از کادر گوش می‌دهد.",
+    "shots": [
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot beside sofa",
+        "start": "Same family room, formal clothes approved from EP20, tea and flowers on table, phone idle offscreen.",
+        "action": "Amir sits across from Maliheh, tries to hide nervousness with a smile; she points at untouched tea.",
+        "end": "Both seated, tea untouched.",
+        "cues": [
+          {
+            "range": "1.0-3.1",
+            "speaker": "Maliheh",
+            "line": "چرا چاییتو نمی‌خوری؟"
+          },
+          {
+            "range": "3.7-5.6",
+            "speaker": "Amir",
+            "line": "از استرس یادم رفته!"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>ring",
+        "camera": "Object two-shot, humans offscreen",
+        "start": "Zangi handset seated, Simo beside it; new remote caller has completed dialing offscreen.",
+        "action": "Mechanical bell begins; Zangi flinches and jokes between ring bursts. No caller ID.",
+        "end": "Handset seated, call unanswered.",
+        "cues": [
+          {
+            "range": "0.4-1.3",
+            "speaker": "FX",
+            "line": "mechanical bell"
+          },
+          {
+            "range": "1.8-4.3",
+            "speaker": "Zangi",
+            "line": "وسط خواستگاری هم ول نمی‌کنن!"
+          },
+          {
+            "range": "5.5-6.3",
+            "speaker": "FX",
+            "line": "bell burst"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Nosratollah"
+        ],
+        "call": "ring>live",
+        "camera": "Medium at same table",
+        "start": "Plain yellow phone ringing; father stands beside table.",
+        "action": "Father lifts yellow handset right hand, ring stops immediately, puts it to right ear. Woman asks for Amir; he becomes curious.",
+        "end": "Father receiver right ear; call live.",
+        "cues": [
+          {
+            "range": "0.1-0.5",
+            "speaker": "FX",
+            "line": "last ring stops on pickup"
+          },
+          {
+            "range": "0.9-2.0",
+            "speaker": "Nosratollah",
+            "line": "الو؟"
+          },
+          {
+            "range": "2.6-5.0",
+            "speaker": "Mina@phone",
+            "line": "سلام، امیر اونجاست؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Nosratollah",
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Medium two-shot, no camera cut",
+        "start": "Father holds yellow receiver right ear, Amir walks up to table in response to father's gesture.",
+        "action": "Father hands receiver directly to Amir's left hand; Amir puts it to left ear before any speech from woman.",
+        "end": "Amir holds yellow receiver left ear; father stands nearby.",
+        "cues": [
+          {
+            "range": "1.0-3.2",
+            "speaker": "Nosratollah",
+            "line": "امیر، با تو کار دارن."
+          },
+          {
+            "range": "3.6-4.5",
+            "speaker": "FX",
+            "line": "soft receiver handling"
+          },
+          {
+            "range": "5.0-6.1",
+            "speaker": "Amir",
+            "line": "بفرمایید؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir"
+        ],
+        "call": "live>live",
+        "camera": "Close on Amir, receiver near left ear",
+        "start": "Yellow handset left ear; Maliheh and father out of crop.",
+        "action": "Woman says exact line. Amir realizes conversation sounds suspicious, lowers voice but does not answer before she finishes. Do not show woman.",
+        "end": "Amir still holds yellow handset; mouth closes before cut.",
+        "cues": [
+          {
+            "range": "1.0-3.9",
+            "speaker": "Mina@phone",
+            "line": "امیر جان، پس قرارمون چی شد؟"
+          },
+          {
+            "range": "4.4-6.1",
+            "speaker": "Amir",
+            "line": "بعداً تماس می‌گیرم."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "live>idle",
+        "camera": "Medium two-shot at table",
+        "start": "Amir with yellow handset left ear; Maliheh beside him, has heard only his part and father's earlier call for him.",
+        "action": "Amir seats handset; Maliheh asks who the woman was after he hangs up. Father listens offscreen; do not imply she heard the remote line clearly.",
+        "end": "Yellow handset seated; Amir turns toward Maliheh, awkward.",
+        "cues": [
+          {
+            "range": "0.9-1.3",
+            "speaker": "FX",
+            "line": "hang-up"
+          },
+          {
+            "range": "2.0-4.6",
+            "speaker": "Maliheh",
+            "line": "کی بود که گفتی بعداً زنگ می‌زنی؟"
+          },
+          {
+            "range": "6.8-7.5",
+            "speaker": "FX",
+            "line": "comic sting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "title": "قرار مخفی",
+    "context": "ادامه مستقیم مراسم؛ تلفن خاموش نیست، روی پایه و خط آزاد است.",
+    "story": "امیر روشن می‌کند زن همکار دفتر است و قرار، بازدید یک ساختمان کاری بوده؛ سپس رویای مشترک مطرح می‌شود.",
+    "exit": "ملیحه از امیر می‌خواهد رویایش را با او در میان بگذارد؛ هر دو به تفاهم رسیده‌اند.",
+    "shots": [
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium same table axis",
+        "start": "Yellow handset seated; Amir faces Maliheh, worried.",
+        "action": "Amir explains caller was Mina, office coordinator; Maliheh listens without interrupting.",
+        "end": "Both remain beside table.",
+        "cues": [
+          {
+            "range": "1.1-4.5",
+            "speaker": "Amir",
+            "line": "خانم میناست، همکار دفتر. قرار بازدید داریم."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Close reaction",
+        "start": "Maliheh faces Amir offscreen, arms relaxed.",
+        "action": "She asks why office called this house, waits for explanation.",
+        "end": "Maliheh attentive, not angry.",
+        "cues": [
+          {
+            "range": "1.1-3.8",
+            "speaker": "Maliheh",
+            "line": "پس شماره خونه ما رو از کجا داشت؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Close on Amir",
+        "start": "Amir faces Maliheh, phone seated out of crop.",
+        "action": "He explains he left this number at office because he would be here, then apologizes for not saying so.",
+        "end": "Amir looks sincere.",
+        "cues": [
+          {
+            "range": "1.0-4.8",
+            "speaker": "Amir",
+            "line": "گفته بودم امشب اینجام، شماره رو داده بودم."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot",
+        "start": "Both beside table, phone idle.",
+        "action": "Amir takes folded building sketch from jacket and opens it on coffee table; Maliheh leans toward drawing. Use approved sketch, no AI text.",
+        "end": "Building sketch open on coffee table.",
+        "cues": [
+          {
+            "range": "1.2-4.2",
+            "speaker": "Amir",
+            "line": "دارم برای یه مجموعه درمانی جا پیدا می‌کنم."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object close two-shot, humans out of crop",
+        "start": "Zangi and Simo alone on phone table, handset seated.",
+        "action": "Simo raises eyebrow at the offscreen situation; Zangi smiles knowingly.",
+        "end": "Both on table.",
+        "cues": [
+          {
+            "range": "1.1-4.2",
+            "speaker": "Simo",
+            "line": "قرار کاری هم این‌قدر استرس داره؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Maliheh",
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium at coffee table",
+        "start": "Sketch open; Amir and Maliheh seated beside it.",
+        "action": "Maliheh smiles and asks what their shared future looks like; Amir points at drawing but waits to answer.",
+        "end": "Sketch open, both looking at it.",
+        "cues": [
+          {
+            "range": "1.0-4.0",
+            "speaker": "Maliheh",
+            "line": "حالا بگو، توی این رویا من کجام؟"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "title": "رویای بزرگ",
+    "context": "همان شب، ادامه گفت‌وگو درباره طرح؛ در پایان با کارت تدوینی به حدود ۱۳۷۹ می‌رویم.",
+    "story": "ملیحه رویای درمان و امیر مدیریت مجموعه را شرح می‌دهند؛ گذشت چند سال با ورود تلفن جدید نشان داده می‌شود.",
+    "exit": "جعبه باز تلفن دکمه‌ای کرم روی میز کنار زنگی است؛ هنوز اتصال خط تعویض نشده.",
+    "shots": [
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot at coffee table",
+        "start": "Building sketch open between them, same clothing and seating from EP22.",
+        "action": "Amir points to sketch and explains his goal. Maliheh listens with interest.",
+        "end": "Sketch open; both seated.",
+        "cues": [
+          {
+            "range": "1.0-4.5",
+            "speaker": "Amir",
+            "line": "می‌خوام یه جا بسازیم که مردم راحت درمان بشن."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Close on Maliheh",
+        "start": "Same sketch below frame, Amir offscreen.",
+        "action": "Maliheh points at reception on approved sketch, explains how she'll help.",
+        "end": "Her hand near sketch, warm smile.",
+        "cues": [
+          {
+            "range": "1.0-4.3",
+            "speaker": "Maliheh",
+            "line": "من بخش درمان رو پی می‌گیرم، تو مدیریتشو."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Amir",
+          "Maliheh"
+        ],
+        "call": "idle>idle",
+        "camera": "Medium two-shot",
+        "start": "Both beside sketch; telephone idle elsewhere.",
+        "action": "Amir taps sketch, emphasizes reachable reception; she nods.",
+        "end": "Sketch folded at end, both smiling.",
+        "cues": [
+          {
+            "range": "1.1-4.3",
+            "speaker": "Amir",
+            "line": "مهمه هیچ‌کس پشت تلفن بی‌جواب نمونه."
+          }
+        ]
+      },
+      {
+        "location": "LR_EVE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object close two-shot",
+        "start": "Objects alone, Zangi handset seated.",
+        "action": "Zangi proudly puffs up his chest, Simo raises eyebrow and answers.",
+        "end": "Objects still at table.",
+        "cues": [
+          {
+            "range": "0.9-3.2",
+            "speaker": "Zangi",
+            "line": "من مدیر تماس‌ها می‌شم!"
+          },
+          {
+            "range": "3.9-5.8",
+            "speaker": "Simo",
+            "line": "اول شماره‌گیریتو تند کن!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [],
+        "call": "idle>idle",
+        "camera": "Static matching room plate",
+        "start": "Editorial time jump to about 1379/2000; same room architecture, modest furniture changes approved, no modern smartphone.",
+        "action": "Hold quiet tabletop with wrapped cream telephone box beside seated yellow phone. Add year card locally, not via model; only gentle daylight motion.",
+        "end": "Box next to yellow handset; old phone remains connected and idle.",
+        "cues": [
+          {
+            "range": "0.8-2.0",
+            "speaker": "FX",
+            "line": "light room ambience and cloth rustle"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Dokmei"
+        ],
+        "call": "idle>idle",
+        "camera": "Table-level two-shot, humans absent",
+        "start": "Opened box after clear editorial cut; cream push-button Dokmei stands next to yellow Zangi, still disconnected from wall; Zangi connected and idle.",
+        "action": "Dokmei adjusts red glasses and smiles; Zangi looks at her in shock. No new phone is plugged in yet.",
+        "end": "Both on table; Dokmei disconnected.",
+        "cues": [
+          {
+            "range": "1.1-3.5",
+            "speaker": "Dokmei",
+            "line": "سلام عزیزم، از این به بعد منم هستم!"
+          },
+          {
+            "range": "5.2-6.8",
+            "speaker": "Zangi",
+            "line": "چی؟!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "title": "خانم دکمه‌ای",
+    "context": "حدود ۱۳۷۹/۲۰۰۰؛ همان میز و همان تلفن تازه‌وارد، خط در آغاز فقط به زنگی وصل است.",
+    "story": "زنگی و دکمه‌ای درباره شماره‌گیری رقابت می‌کنند؛ امیر خط را به تلفن جدید منتقل می‌کند.",
+    "exit": "کابل خط از زنگی جدا و به دکمه‌ای وصل شده؛ خبر موبایل جدید به گوش اشیا می‌رسد.",
+    "shots": [
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Dokmei"
+        ],
+        "call": "idle>idle",
+        "camera": "Table close two-shot, no humans",
+        "start": "Zangi connected and seated; Dokmei stands beside him, disconnected, both alone.",
+        "action": "Zangi points at her buttons with a small gesture; Dokmei smirks, stays at same scale.",
+        "end": "Both still in original locations.",
+        "cues": [
+          {
+            "range": "1.0-3.8",
+            "speaker": "Zangi",
+            "line": "با چند تا دکمه فکر کردی نابغه‌ای؟"
+          },
+          {
+            "range": "4.4-6.4",
+            "speaker": "Dokmei",
+            "line": "حداقل معطل نمی‌کنم!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi"
+        ],
+        "call": "idle>idle",
+        "camera": "Close on rotary dial",
+        "start": "Zangi connected, receiver on cradle, no actual call.",
+        "action": "He shows off the rotary dial by pointing, does not move the actual dial or make a call.",
+        "end": "Handset seated, line idle.",
+        "cues": [
+          {
+            "range": "1.2-4.2",
+            "speaker": "Zangi",
+            "line": "شماره‌گیری قدیمی خودش یه هنره!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Dokmei",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object two-shot, no humans",
+        "start": "Dokmei disconnected, handset on cradle; Simo beside her.",
+        "action": "Dokmei taps her own button lightly as demonstration; no line tone or actual outgoing call; Simo gives approving nod.",
+        "end": "New phone remains disconnected.",
+        "cues": [
+          {
+            "range": "1.0-3.4",
+            "speaker": "Dokmei",
+            "line": "یه فشار، یه شماره؛ همین!"
+          },
+          {
+            "range": "4.1-5.7",
+            "speaker": "Simo",
+            "line": "داور می‌پسنده!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>idle",
+        "camera": "Low insert, hands only with character reference",
+        "start": "Both ordinary phone props on same table; old yellow line plug in wall; new cream handset seated.",
+        "action": "Amir swaps the single wall line connection from old yellow phone to cream phone using its matching line plug; no active call, both handsets remain seated.",
+        "end": "Only cream phone connected; yellow phone disconnected.",
+        "cues": [
+          {
+            "range": "0.8-2.2",
+            "speaker": "FX",
+            "line": "old line plug removed"
+          },
+          {
+            "range": "2.7-4.0",
+            "speaker": "FX",
+            "line": "new line plug seated"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Dokmei"
+        ],
+        "call": "idle>idle",
+        "camera": "Close two-shot, humans absent",
+        "start": "Old phone disconnected; new phone connected, both handsets seated.",
+        "action": "Dokmei adjusts glasses, declares victory; Zangi looks at loose old line plug and pouts.",
+        "end": "Both remain on table; only new phone connected.",
+        "cues": [
+          {
+            "range": "1.2-3.6",
+            "speaker": "Dokmei",
+            "line": "دیدی عزیزم؟ نوبت من شد!"
+          },
+          {
+            "range": "4.4-6.2",
+            "speaker": "Zangi",
+            "line": "خیلی پررو شدی‌ها!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Dokmei",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Table close, no humans",
+        "start": "New phone connected, old phone out of crop; Simo leans in.",
+        "action": "Offscreen Amir, speaking to human family in room, mentions buying a mobile; objects hear him but do not address him. Simo looks astonished.",
+        "end": "Both look toward offscreen room; line idle.",
+        "cues": [
+          {
+            "range": "1.0-3.5",
+            "speaker": "Amir@room",
+            "line": "دارم یه موبایل هم می‌خرم."
+          },
+          {
+            "range": "4.2-6.4",
+            "speaker": "Simo",
+            "line": "موبایل دیگه چیه؟"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "title": "غول آنتن‌دار",
+    "context": "حدود ۱۳۸۰/۲۰۰۱؛ دکمه‌ای خط خانه را دارد، زنگی قطع است؛ امیر موبایل آجری GSM آورده است.",
+    "story": "قدرتی ورود موبایل را به رخ زنگی می‌کشد؛ امیر با موبایل تماس واقعی برقرار می‌کند.",
+    "exit": "امیر تماس موبایل را تمام کرده؛ زنگی بی‌استفاده روی میز باقی می‌ماند.",
+    "shots": [
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Ghodrati",
+          "Zangi"
+        ],
+        "call": "idle>idle",
+        "camera": "Object close two-shot",
+        "start": "After a short time jump, black brick Ghodrati with antenna on table, disconnected Zangi beside him; humans absent.",
+        "action": "Ghodrati straightens sunglasses and boasts; Zangi looks at antenna with suspicion.",
+        "end": "Both on table; no active mobile call.",
+        "cues": [
+          {
+            "range": "1.1-3.6",
+            "speaker": "Ghodrati",
+            "line": "داداش، دوران سیم تموم شد!"
+          },
+          {
+            "range": "4.1-6.9",
+            "speaker": "Zangi",
+            "line": "بی‌سیم؟ پس چطور فرار نمی‌کنی؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Ghodrati",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object two-shot",
+        "start": "Black brick phone still on table, Simo peers at antenna.",
+        "action": "Ghodrati points at antenna and grins; Simo looks at his own coils sadly.",
+        "end": "Both remain on table.",
+        "cues": [
+          {
+            "range": "1.1-3.5",
+            "speaker": "Ghodrati",
+            "line": "من از هوا وصل می‌شم عزیزم!"
+          },
+          {
+            "range": "4.3-5.9",
+            "speaker": "Simo",
+            "line": "پس من چی؟"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "idle>dial",
+        "camera": "Medium close, human layer",
+        "start": "Plain black brick mobile with external antenna on table, no face, line idle; disconnected yellow phone can remain out of focus.",
+        "action": "Amir picks up the mobile in right hand, enters a few digits with thumb, editorial ellipsis for intermediate digits, presses green call/send button at end; do not use rotary mechanics or lift to hear dial tone.",
+        "end": "Mobile in right hand, outgoing call being set up.",
+        "cues": [
+          {
+            "range": "1.0-2.5",
+            "speaker": "FX",
+            "line": "quiet keypad clicks"
+          },
+          {
+            "range": "4.2-4.6",
+            "speaker": "FX",
+            "line": "send button click"
+          },
+          {
+            "range": "5.0-6.7",
+            "speaker": "Amir",
+            "line": "بذار امتحانش کنیم."
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "dial>ring",
+        "camera": "Medium same axis",
+        "start": "Mobile in right hand after send; no dial tone, no landline bell.",
+        "action": "Amir raises mobile to right ear and hears outgoing ringback; he smiles, waits.",
+        "end": "Mobile right ear; remote destination ringing.",
+        "cues": [
+          {
+            "range": "1.0-2.0",
+            "speaker": "FX",
+            "line": "ringback"
+          },
+          {
+            "range": "3.7-4.8",
+            "speaker": "FX",
+            "line": "ringback"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "ring>idle",
+        "camera": "Medium close",
+        "start": "Mobile right ear, outgoing ringback.",
+        "action": "Remote party Maliheh answers; ringback stops. Amir asks whether she hears him. Maliheh confirms through the mobile, Amir smiles and says a short exclamation; then lowers phone and presses end. No landline handset moves.",
+        "end": "Mobile in right hand, call ended.",
+        "cues": [
+          {
+            "range": "0.1-0.5",
+            "speaker": "FX",
+            "line": "ringback ceases at remote answer"
+          },
+          {
+            "range": "0.8-2.4",
+            "speaker": "Amir",
+            "line": "الو؟ صدامو داری؟"
+          },
+          {
+            "range": "2.8-4.0",
+            "speaker": "Maliheh@phone",
+            "line": "آره، واضح میاد!"
+          },
+          {
+            "range": "4.4-5.4",
+            "speaker": "Amir",
+            "line": "چه جالب!"
+          },
+          {
+            "range": "6.1-6.4",
+            "speaker": "FX",
+            "line": "end button"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object close two-shot",
+        "start": "Amir gone, disconnected Zangi and Simo on table; old plug visibly loose.",
+        "action": "Zangi looks at quiet receiver, Simo tries a small reassuring smile. No real ring.",
+        "end": "Old phone stays disconnected, both still.",
+        "cues": [
+          {
+            "range": "1.2-4.0",
+            "speaker": "Zangi",
+            "line": "یعنی دیگه بدون منم زنگ می‌زنن؟"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "title": "دیگه زنگ نمی‌زنن",
+    "context": "چند سال بعد؛ گذر زمان با تدوین و تغییر نور/وسایل نشان داده می‌شود، زنگی از EP24 قطع است.",
+    "story": "زنگی دلتنگ تماس‌هاست؛ سیمو ادای زنگ درمی‌آورد و خانواده تصمیم می‌گیرد تلفن را جمع کند.",
+    "exit": "زنگی و سیمو در جعبه مقوایی باز کنار میز هستند، کابل قطع است و قرار است به انباری منتقل شوند.",
+    "shots": [
+      {
+        "location": "LR_TRANSITION",
+        "cast": [],
+        "call": "offline>offline",
+        "camera": "Static table insert",
+        "start": "Editorial time jump across 2000s; old yellow phone disconnected, handset seated, dust on table; no modern date text generated.",
+        "action": "Hold on unused phone and loose wall plug as daylight fades by local cut, not magical ageing.",
+        "end": "Old phone unchanged, still disconnected.",
+        "cues": [
+          {
+            "range": "0.5-2.8",
+            "speaker": "FX",
+            "line": "quiet room clock, no bell"
+          }
+        ],
+        "timeJump": "ERA_SCOPE: mobile call in EP25 ended; now foreground state concerns the permanently disconnected antique, not the active mobile/cream line."
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi"
+        ],
+        "call": "offline>offline",
+        "camera": "Close on object, no humans",
+        "start": "Zangi on table, disconnected and quiet.",
+        "action": "He looks longingly at receiver, dust on body without altering design.",
+        "end": "Zangi still and sad.",
+        "cues": [
+          {
+            "range": "1.0-4.0",
+            "speaker": "Zangi",
+            "line": "قبلاً یه دقیقه هم آروم نمی‌گرفتم..."
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Table two-shot",
+        "start": "Simo beside disconnected Zangi, no humans.",
+        "action": "Simo imitates a telephone ring with his MOUTH, then speaks; Zangi jolts and realizes it was not real.",
+        "end": "Old line remains disconnected; Zangi softens.",
+        "cues": [
+          {
+            "range": "0.8-1.6",
+            "speaker": "Simo",
+            "line": "زِرررینگ!"
+          },
+          {
+            "range": "2.2-4.9",
+            "speaker": "Simo",
+            "line": "زنگ زدم که دلت نگیره!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "offline>offline",
+        "camera": "Medium at table, human layer",
+        "start": "Use approved time-appropriate Amir adult wardrobe/appearance variant, or crop to torso/hands if unavailable; plain yellow phone disconnected.",
+        "action": "Amir holds an empty open cardboard box next to phone and looks at dust; says he'll put it away safely.",
+        "end": "Open box beside phone.",
+        "cues": [
+          {
+            "range": "1.1-4.1",
+            "speaker": "Amir",
+            "line": "بذار این تلفن قدیمیو ببرم انباری."
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Object two-shot, humans out of crop",
+        "start": "Open cardboard box beside table; old phone disconnected.",
+        "action": "Zangi looks at box, frightened; Simo moves closer and reassures him.",
+        "end": "Both stay by open box.",
+        "cues": [
+          {
+            "range": "1.0-2.9",
+            "speaker": "Zangi",
+            "line": "یعنی کارمون تمومه؟"
+          },
+          {
+            "range": "3.5-5.8",
+            "speaker": "Simo",
+            "line": "من که تنهات نمی‌ذارم!"
+          }
+        ]
+      },
+      {
+        "location": "LR_TRANSITION",
+        "cast": [
+          "Amir"
+        ],
+        "call": "offline>offline",
+        "camera": "Hands-only insert, human layer",
+        "start": "Open box on table, ordinary yellow phone disconnected, gray separate cord prop nearby.",
+        "action": "Amir gently places ordinary phone and loose separate gray cord into box; no extra handset, no live cable. Leave flaps open.",
+        "end": "Phone and cord inside open box, receiver seated.",
+        "cues": [
+          {
+            "range": "1.0-2.8",
+            "speaker": "FX",
+            "line": "cardboard rustle"
+          },
+          {
+            "range": "4.0-5.7",
+            "speaker": "Amir",
+            "line": "حیفه دورش بندازیم."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "title": "تبعید به انباری",
+    "context": "همان روز جعبه به انباری می‌رود؛ سپس سال‌ها می‌گذرد.",
+    "story": "زنگی و سیمو در انباری فراموش می‌شوند؛ زنگی از سکوت می‌ترسد تا اینکه در باز می‌شود.",
+    "exit": "در انباری در سال ۱۴۰۵/۲۰۲۶ باز شده و نور روی جعبه نیمه‌باز افتاده؛ هنوز کسی دیده نشده است.",
+    "shots": [
+      {
+        "location": "STORAGE_DAY",
+        "cast": [],
+        "call": "offline>offline",
+        "camera": "Static medium at shelf",
+        "start": "Same cardboard box from EP26, flaps loosely folded during move, one frayed corner; now on low storage shelf after editorial ellipsis, no label needed.",
+        "action": "Hold on box as an unseen hand leaves crop; door closes offscreen. No phone ring.",
+        "end": "Box on low shelf, one flap already slightly ajar; room darker.",
+        "cues": [
+          {
+            "range": "1.0-2.6",
+            "speaker": "FX",
+            "line": "cardboard settling"
+          },
+          {
+            "range": "4.4-5.2",
+            "speaker": "FX",
+            "line": "door latch"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_NIGHT",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Close inside open-top box, magical layer",
+        "start": "After short editorial cut to darkness, same box on same shelf with one flap ajar; Zangi and Simo visible inside, both disconnected.",
+        "action": "Simo tries to cheer Zangi by recalling first romantic call; Zangi smiles faintly.",
+        "end": "Both inside box, flap ajar.",
+        "cues": [
+          {
+            "range": "1.0-3.6",
+            "speaker": "Simo",
+            "line": "یادته اولین بار امیر زنگ زد؟"
+          },
+          {
+            "range": "4.1-6.0",
+            "speaker": "Zangi",
+            "line": "چه روزایی بود..."
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_NIGHT",
+        "cast": [
+          "Zangi"
+        ],
+        "call": "offline>offline",
+        "camera": "Tight close on face",
+        "start": "Zangi inside same box, dust, Simo out of crop.",
+        "action": "Zangi looks toward darkness and speaks softly; no phone bell.",
+        "end": "Zangi still in box.",
+        "cues": [
+          {
+            "range": "1.4-4.5",
+            "speaker": "Zangi",
+            "line": "از سکوت می‌ترسم، نه تاریکی."
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_NIGHT",
+        "cast": [
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Close inside box",
+        "start": "Simo curled beside Zangi, same red shoes and gray coils.",
+        "action": "Simo nudges closer and reassures him; expression tender, not silly.",
+        "end": "Simo settled next to Zangi.",
+        "cues": [
+          {
+            "range": "1.2-3.8",
+            "speaker": "Simo",
+            "line": "تا من هستم تنها نیستی."
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_NIGHT",
+        "cast": [],
+        "call": "offline>offline",
+        "camera": "Static shelf insert",
+        "start": "Editorial ellipsis over years, same box location, gradual dust changes by static editorial dissolves; no magical teleport.",
+        "action": "Hold same composition, dust motes visible, storage room quiet; years later card added locally.",
+        "end": "Box still on same shelf, one flap ajar.",
+        "cues": [
+          {
+            "range": "0.8-3.2",
+            "speaker": "FX",
+            "line": "very soft ambience, no speech"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Box-level two-shot facing door",
+        "start": "Year 1405/2026, dark storage, same box flap ajar.",
+        "action": "Door opens offscreen; warm daylight spreads across box, objects lift eyes in surprise. No human shown yet.",
+        "end": "Door open, light on objects, both in box.",
+        "cues": [
+          {
+            "range": "0.7-1.8",
+            "speaker": "FX",
+            "line": "door creak"
+          },
+          {
+            "range": "3.1-4.4",
+            "speaker": "Simo",
+            "line": "زنگی... نور!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "title": "سی سال بعد",
+    "context": "۱۴۰۵/۲۰۲۶؛ حدود سی سال پس از EP01. امیر حدود سی سال مسن‌تر است؛ مرجع AmirOlder باید پیش از مصرف کردیت ساخته و تأیید شود.",
+    "story": "امیر تلفن قدیمی را در انباری پیدا می‌کند؛ با یاد تماس عاشقانه آن را برای دفتر برمی‌دارد.",
+    "exit": "امیر جعبه تلفن را برداشته و قصد انتقال به دفتر را دارد؛ زنگی هنوز قطع از شبکه است.",
+    "shots": [
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>offline",
+        "camera": "Medium at storage doorway",
+        "start": "Door already open, daylight on shelf; older Amir uses approved aged variant derived from original identity, no unapproved young model.",
+        "action": "He steps inside, notices distinctive box, approaches shelf slowly.",
+        "end": "Older Amir beside shelf, box on shelf.",
+        "cues": [
+          {
+            "range": "1.1-3.7",
+            "speaker": "AmirOlder",
+            "line": "این جعبه هنوز اینجاست؟"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>offline",
+        "camera": "Hands/medium insert",
+        "start": "Box on shelf, flap ajar.",
+        "action": "He lifts flap fully and looks inside; plain yellow rotary phone and loose gray cord in box, handset seated.",
+        "end": "Flap open; he looks at phone.",
+        "cues": [
+          {
+            "range": "1.1-2.5",
+            "speaker": "FX",
+            "line": "cardboard rustle"
+          },
+          {
+            "range": "3.0-5.1",
+            "speaker": "AmirOlder",
+            "line": "وای... تلفن قدیمی!"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "offline>offline",
+        "camera": "Object close two-shot, human out of crop",
+        "start": "Same box open in magical layer, both still disconnected.",
+        "action": "Simo jumps once inside box and smiles; Zangi recognizes older Amir by voice.",
+        "end": "Both inside box, no ring.",
+        "cues": [
+          {
+            "range": "1.1-3.3",
+            "speaker": "Simo",
+            "line": "بالاخره پیدامون کردن!"
+          },
+          {
+            "range": "4.0-6.0",
+            "speaker": "Zangi",
+            "line": "این صدا رو می‌شناسم!"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>offline",
+        "camera": "Close on older Amir",
+        "start": "Older Amir holding plain yellow phone gently with two hands over open box, receiver remains seated.",
+        "action": "He smiles nostalgically at rotary dial. Do not age or rejuvenate within shot.",
+        "end": "Phone supported above box, no connection.",
+        "cues": [
+          {
+            "range": "1.0-4.0",
+            "speaker": "AmirOlder",
+            "line": "با همین تلفن چقدر دردسر کشیدیم!"
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>offline",
+        "camera": "Medium at shelf",
+        "start": "Phone held above open box.",
+        "action": "He places phone back into box safely, leaves cord alongside, folds flap loosely.",
+        "end": "Phone and cord inside box, flap loosely closed.",
+        "cues": [
+          {
+            "range": "1.1-2.4",
+            "speaker": "FX",
+            "line": "soft plastic and cardboard contact"
+          },
+          {
+            "range": "3.0-5.4",
+            "speaker": "AmirOlder",
+            "line": "می‌برمت دفتر، یادگاری بمونی."
+          }
+        ]
+      },
+      {
+        "location": "STORAGE_DAY",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>offline",
+        "camera": "Medium from doorway",
+        "start": "Box closed loosely on shelf; older Amir beside it.",
+        "action": "He lifts box with both hands, exits through open door; no cord trailing or connection.",
+        "end": "Box leaves storage with Amir.",
+        "cues": [
+          {
+            "range": "1.0-4.8",
+            "speaker": "FX",
+            "line": "footsteps and cardboard handling"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "title": "بازگشت زنگی",
+    "context": "۱۴۰۵/۲۰۲۶، روز بعد در دفتر مدیریت مجتمع درمانی؛ تلفن زرد یادگاری است و به خط متصل نیست.",
+    "story": "زنگی وارد دفتر می‌شود و صدای تلفن واقعی مرکز را می‌شنود؛ تماس بیمار به مدیر منتقل می‌شود.",
+    "exit": "امیر بزرگسال گوشی تلفن اداری را در دست دارد؛ بیمار از تماس‌های قبلی بی‌پاسخ شکایت می‌کند.",
+    "shots": [
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "offline>idle",
+        "camera": "Medium at office desk",
+        "start": "Modern clinic office, separate ordinary modern desk SIP phone connected to network, empty corner reserved for old yellow phone.",
+        "action": "Older Amir opens box and places plain yellow rotary souvenir and loose gray cord on corner of desk away from active phone. Old telephone stays unplugged; office phone idle.",
+        "end": "Yellow souvenir on corner, active desk phone separate and idle.",
+        "cues": [
+          {
+            "range": "1.1-3.7",
+            "speaker": "AmirOlder",
+            "line": "اینجا جاته، کنار میز خودم."
+          }
+        ],
+        "timeJump": "DEVICE_SCOPE: antique stays offline; state after shot refers exclusively to the separate modern office phone."
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>idle",
+        "camera": "Object close two-shot, human out of crop",
+        "start": "Zangi and Simo on desk corner, old plug loose; separate office phone out of crop.",
+        "action": "Zangi looks around at new office, Simo notices modern handset; both whisper privately.",
+        "end": "Both on desk corner; old handset seated.",
+        "cues": [
+          {
+            "range": "1.1-3.6",
+            "speaker": "Simo",
+            "line": "عجب جایی!"
+          },
+          {
+            "range": "4.1-6.3",
+            "speaker": "Zangi",
+            "line": "اینجا دیگه چندتا خط دارن؟"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_RECEPTION",
+        "cast": [],
+        "call": "idle>idle",
+        "camera": "Static medium insert",
+        "start": "Fictional reception, no visible patients or receptionist faces; active separate modern desk phone and call queue monitor.",
+        "action": "Show busy work area through still props and muted notification ambience; add fictional queue graphics in edit only, no personal data or AI text.",
+        "end": "Modern reception phone and monitor remain; old phone not present.",
+        "cues": [
+          {
+            "range": "0.8-3.2",
+            "speaker": "FX",
+            "line": "quiet clinic ambience, restrained distant office sounds"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "idle>ring",
+        "camera": "Close on objects, modern phone partly offscreen",
+        "start": "Old phone unplugged on desk corner; active modern phone connected separately.",
+        "action": "Transferred incoming call rings on the modern desk phone only. Zangi turns toward its sound; Simo listens. Old yellow bell never rings.",
+        "end": "Modern phone ringing; old phone disconnected.",
+        "cues": [
+          {
+            "range": "0.4-1.3",
+            "speaker": "FX",
+            "line": "modern office ringtone from separate phone"
+          },
+          {
+            "range": "1.9-4.4",
+            "speaker": "Zangi",
+            "line": "اینجا همه زنگ می‌زنن؛ کی جواب می‌ده؟"
+          },
+          {
+            "range": "5.4-6.3",
+            "speaker": "FX",
+            "line": "modern ringtone"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "ring>live",
+        "camera": "Medium at desk, human layer",
+        "start": "Modern desk phone ringing, yellow souvenir visibly separate and unplugged.",
+        "action": "Older Amir lifts modern receiver right hand to right ear; modern ringtone stops; greets professionally.",
+        "end": "Modern receiver right ear; transferred call connected.",
+        "cues": [
+          {
+            "range": "0.1-0.5",
+            "speaker": "FX",
+            "line": "modern ring stops on pickup"
+          },
+          {
+            "range": "1.1-3.6",
+            "speaker": "AmirOlder",
+            "line": "سلام، مدیریت مجتمع، بفرمایید."
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "live>live",
+        "camera": "Close reaction",
+        "start": "Modern receiver right ear; old phone not in focus.",
+        "action": "Offscreen patient complains about unanswered earlier calls; Amir listens, mouth closed, eyebrows tighten.",
+        "end": "Modern receiver right ear, complaint unresolved.",
+        "cues": [
+          {
+            "range": "1.0-4.5",
+            "speaker": "Patient@phone",
+            "line": "صبح چند بار زنگ زدم، هیچ‌کس جواب نداد!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "title": "آخرین زنگ",
+    "context": "ادامه مستقیم تماس شکایت EP29؛ مدیر روی گوشی اداری است و زنگی یادگاریِ قطع‌شده.",
+    "story": "امیر متوجه می‌شود تعداد تماس‌های بی‌پاسخ در گزارش مرکز زیاد است؛ بیمار به دلیل انتظار از ادامه منصرف می‌شود.",
+    "exit": "بیمار تماس را پایان داده و امیر مقابل گزارش تماس‌های بی‌پاسخ می‌ماند؛ فصل دوم درباره مدیریت پاسخگویی آغاز می‌شود.",
+    "shots": [
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "live>live",
+        "camera": "Close at desk, match EP29",
+        "start": "Modern receiver right ear, patient call connected; old yellow phone unplugged.",
+        "action": "Amir reacts with surprise, apologizes, asks for a moment to check the report; no button presses yet.",
+        "end": "Receiver right ear, eyes on monitor.",
+        "cues": [
+          {
+            "range": "0.9-4.2",
+            "speaker": "AmirOlder",
+            "line": "عذر می‌خوام، اجازه بدین همین الان بررسی کنم."
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "live>live",
+        "camera": "Over-shoulder medium",
+        "start": "Amir still on modern receiver right ear, free left hand near mouse.",
+        "action": "He uses left hand to open an existing fictional missed-calls dashboard; do not show real patient data or render readable text. Add approved fictional report in post.",
+        "end": "Monitor open to fictional report, call still live.",
+        "cues": [
+          {
+            "range": "0.7-2.5",
+            "speaker": "FX",
+            "line": "mouse clicks"
+          },
+          {
+            "range": "3.3-5.6",
+            "speaker": "AmirOlder",
+            "line": "این همه تماس بی‌پاسخ؟!"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_RECEPTION",
+        "cast": [],
+        "call": "live>live",
+        "camera": "Static insert of office station",
+        "start": "Same fictional call center, no people; active reception phone separate; manager's ongoing call offscreen.",
+        "action": "Hold on monitor with approved local insert showing anonymous missed-call history and timestamps, not active calls labeled as missed. No real metrics asserted.",
+        "end": "Report remains visible; no change to manager's call.",
+        "cues": [
+          {
+            "range": "0.9-3.3",
+            "speaker": "FX",
+            "line": "soft clinic ambience"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "Zangi",
+          "Simo"
+        ],
+        "call": "live>live",
+        "camera": "Object close two-shot, human out of crop",
+        "start": "Disconnected old phone on desk corner; manager speaks elsewhere in room.",
+        "action": "Zangi looks toward modern equipment, Simo shakes head. Human cannot hear them.",
+        "end": "Old phone stays disconnected; both thoughtful.",
+        "cues": [
+          {
+            "range": "1.0-3.8",
+            "speaker": "Zangi",
+            "line": "این‌همه زنگ... کی جوابشونو می‌ده؟"
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "live>live",
+        "camera": "Close same axis",
+        "start": "Amir modern receiver at right ear, eyes on report.",
+        "action": "He offers to arrange help now, waits, hears patient reply. Keep patient offscreen and lips closed during reply.",
+        "end": "Amir surprised and concerned, receiver right ear.",
+        "cues": [
+          {
+            "range": "0.8-3.3",
+            "speaker": "AmirOlder",
+            "line": "الان براتون هماهنگ می‌کنم."
+          },
+          {
+            "range": "3.9-6.3",
+            "speaker": "Patient@phone",
+            "line": "نه ممنون، دیگه دیر شده."
+          }
+        ]
+      },
+      {
+        "location": "CLINIC_OFFICE",
+        "cast": [
+          "AmirOlder"
+        ],
+        "call": "live>idle",
+        "camera": "Medium close, monitor edge",
+        "start": "Manager still holds modern receiver, patient connected.",
+        "action": "Patient states they are going to another center, then remote disconnects; Amir seats modern receiver and looks at report. End on consequence, no invented sales pitch.",
+        "end": "Modern phone seated, call ended, manager looks at fictional missed-calls report.",
+        "cues": [
+          {
+            "range": "0.7-3.6",
+            "speaker": "Patient@phone",
+            "line": "من دیگه می‌رم یه مرکز دیگه."
+          },
+          {
+            "range": "4.1-4.5",
+            "speaker": "FX",
+            "line": "remote disconnect"
+          },
+          {
+            "range": "5.0-5.4",
+            "speaker": "FX",
+            "line": "local hang-up"
+          },
+          {
+            "range": "6.8-7.5",
+            "speaker": "FX",
+            "line": "short dramatic sting"
+          }
+        ]
+      }
+    ]
+  }
+]
