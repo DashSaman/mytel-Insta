@@ -55,7 +55,7 @@
         "call": "idle>ring",
         "camera": "Close reaction",
         "start": "Phone silent on cradle, Maliheh close by.",
-        "action": "A different caller has dialed offscreen; bell rings. She perks up and reaches for phone.",
+        "action": "A different caller has dialed offscreen; bell rings. She perks up, whispers to herself before connection and reaches for phone.",
         "end": "Hand hovering over seated ringing handset.",
         "cues": [
           {
@@ -64,9 +64,9 @@
             "line": "bell burst"
           },
           {
-            "range": "2.0-3.2",
+            "range": "2.0-3.9",
             "speaker": "Maliheh",
-            "line": "امیر؟"
+            "line": "نکنه امیر باشه؟"
           },
           {
             "range": "5.0-5.9",
@@ -453,7 +453,8 @@
             "speaker": "Nosratollah@memory",
             "line": "قرار بود زنگ بزنه؛ اون روز داشتیم اسباب می‌کشیدیم."
           }
-        ]
+        ],
+        "timeJump": "FLASHBACK_ENTER: clearly different time in editorial; foreground phone is the former disconnected line, not the present-day active line."
       },
       {
         "location": "FLASHBACK_TABLE",
@@ -487,7 +488,8 @@
             "speaker": "Nosratollah",
             "line": "فکر کردم پشیمون شده؛ منم دیگه سراغش نرفتم."
           }
-        ]
+        ],
+        "timeJump": "FLASHBACK_EXIT: return to the present-day LR_EVE room and its idle, connected line."
       },
       {
         "location": "LR_EVE",
@@ -1084,9 +1086,9 @@
         "end": "Maliheh worried, receiver still left ear.",
         "cues": [
           {
-            "range": "0.8-3.0",
+            "range": "0.8-3.1",
             "speaker": "Maliheh",
-            "line": "عکستونو با بابام پیدا کردم."
+            "line": "عکس باباتو کنار بابام پیدا کردم."
           },
           {
             "range": "3.6-6.1",

@@ -1,0 +1,127 @@
+{
+  "cast": {
+    "Amir": {
+      "file": "amir.png",
+      "voice": "MYTEL_AMIR_FA",
+      "kind": "human"
+    },
+    "Maliheh": {
+      "file": "malihe.png",
+      "voice": "MYTEL_MALIHEH_FA",
+      "kind": "human"
+    },
+    "Nosratollah": {
+      "file": "haj-nosratollah.png",
+      "voice": "MYTEL_NOSRATOLLAH_FA",
+      "kind": "human"
+    },
+    "Zangi": {
+      "file": "mr-zangi.png",
+      "voice": "MYTEL_ZANGI_FA",
+      "kind": "object"
+    },
+    "Simo": {
+      "file": "simo.png",
+      "voice": "MYTEL_SIMO_FA",
+      "kind": "object"
+    },
+    "Dokmei": {
+      "file": "mrs-dokmei.png",
+      "voice": "MYTEL_DOKMEI_FA",
+      "kind": "object"
+    },
+    "Ghodrati": {
+      "file": "ghodrati.png",
+      "voice": "MYTEL_GHODRATI_FA",
+      "kind": "object"
+    },
+    "AmirOlder": {
+      "file": null,
+      "voice": "MYTEL_AMIR_OLDER_FA (required, not yet verified)",
+      "kind": "human",
+      "pending": true
+    }
+  },
+  "offscreen": {
+    "Parvin": "MYTEL_PARVIN_FA (create/preview once; older Iranian woman, medium-low calm voice)",
+    "Ahmad": "MYTEL_AHMAD_FA (create/preview once; older Iranian man, warm mellow voice, distinct from Nosratollah)",
+    "Mina": "MYTEL_MINA_FA (create/preview once; professional young/middle adult Iranian woman, matter-of-fact, distinct from Maliheh)",
+    "Patient": "MYTEL_PATIENT_FA (create/preview once; adult Iranian woman, frustrated but clear, distinct from other women)"
+  },
+  "locations": {
+    "AMIR_NIGHT": {
+      "name": "AmirBedroomNight",
+      "file": "production/ep01/environments/amir-bedroom-night.png",
+      "branch": "ep01-production",
+      "note": "Flow tile observed as Empty bedroom at night; resolve real asset by picker, not literal unverified alias. Same modest room and black rotary prop."
+    },
+    "LR_NIGHT": {
+      "name": "LivingRoomNight",
+      "file": "production/ep01/environments/living-room-night.png",
+      "branch": "ep01-production",
+      "note": "Reuse existing plate only if clean and visually consistent. Must have one telephone table and no duplicate phone."
+    },
+    "ENT_DAY": {
+      "name": "EntranceDay",
+      "note": "Same family home's entrance, same door, wall and corridor geometry."
+    },
+    "LR_DAY": {
+      "name": "LivingRoomDay",
+      "note": "Day relight/derive from LivingRoomNight without changing furniture layout."
+    },
+    "STREET_NIGHT": {
+      "name": "StreetNight",
+      "note": "Same family home's facade, door and lit window; match EntranceDay/Eve geography; no modern cars/technology."
+    },
+    "AMIR_DAWN": {
+      "name": "AmirBedroomDawn",
+      "note": "Dawn relight of same AmirBedroomNight; same desk, camera axis and black phone."
+    },
+    "LR_DAWN": {
+      "name": "LivingRoomDawn",
+      "note": "Dawn relight of LivingRoomNight; same floor, walls, table and jack."
+    },
+    "LR_EVE": {
+      "name": "LivingRoomEvening",
+      "note": "Evening relight of same family room; preserve layout."
+    },
+    "FLASHBACK_TABLE": {
+      "name": "FlashbackTable",
+      "note": "Earlier home during move, boxes and disconnected line; distinguish memory with editorial tint, no young faces."
+    },
+    "ENT_EVE": {
+      "name": "EntranceEvening",
+      "note": "Relight EntranceDay; door opens inward on same hinge, not a different house."
+    },
+    "LR_TRANSITION": {
+      "name": "LivingRoomTransition",
+      "note": "Family room circa 1379 and early 1380s; same architecture, controlled era changes; keep anchor props where scripted."
+    },
+    "STORAGE_DAY": {
+      "name": "StorageDay",
+      "note": "One low shelf, box with distinctive frayed corner, doorway at consistent screen side."
+    },
+    "STORAGE_NIGHT": {
+      "name": "StorageNight",
+      "note": "Same storage geometry, darker lighting; box does not change position."
+    },
+    "CLINIC_OFFICE": {
+      "name": "ClinicOfficeDay",
+      "note": "Fictional 1405 clinic manager office; separate modern SIP desk phone; old yellow telephone is unplugged decorative object."
+    },
+    "CLINIC_RECEPTION": {
+      "name": "ClinicReceptionDay",
+      "note": "Fictional modern clinic reception; anonymous dashboard insert added in edit, no real patient data."
+    }
+  },
+  "allowedStates": [
+    "idle",
+    "dial",
+    "ring",
+    "live",
+    "busy",
+    "dead",
+    "offline"
+  ],
+  "project": "https://flow.google.com/project/9d5c55e4-b707-49b3-b852-77411ff81ec0"
+}

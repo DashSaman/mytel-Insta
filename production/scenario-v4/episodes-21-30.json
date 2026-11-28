@@ -4,7 +4,7 @@
     "title": "خواستگاری تلفنی",
     "context": "چند روز بعد، مراسم خواستگاری؛ امیر شماره خانه میزبان را برای تماس کاری اضطراری همان عصر به دفتر داده است (این نکته برای بیننده در EP22 روشن می‌شود).",
     "story": "تماس یک زن از دفتر کاری امیر سوءتفاهم ایجاد می‌کند؛ ملیحه منتظر توضیح می‌ماند.",
-    "exit": "پدر گوشی را گذاشته و به امیر نگاه می‌کند؛ ملیحه منتظر توضیح درباره قرار زن ناشناس است.",
+    "exit": "امیر گوشی را روی پایه گذاشته و ملیحه منتظر توضیح درباره تماس زن ناشناس است؛ پدر هم خارج از کادر گوش می‌دهد.",
     "shots": [
       {
         "location": "LR_EVE",
@@ -591,7 +591,7 @@
             "line": "داداش، دوران سیم تموم شد!"
           },
           {
-            "range": "4.3-6.0",
+            "range": "4.1-6.9",
             "speaker": "Zangi",
             "line": "بی‌سیم؟ پس چطور فرار نمی‌کنی؟"
           }
@@ -680,7 +680,7 @@
         "call": "ring>idle",
         "camera": "Medium close",
         "start": "Mobile right ear, outgoing ringback.",
-        "action": "Remote party answers; ringback stops. Amir greets and gives short line; then lowers phone, presses end button. No landline handset moves.",
+        "action": "Remote party Maliheh answers; ringback stops. Amir asks whether she hears him. Maliheh confirms through the mobile, Amir smiles and says a short exclamation; then lowers phone and presses end. No landline handset moves.",
         "end": "Mobile in right hand, call ended.",
         "cues": [
           {
@@ -689,12 +689,22 @@
             "line": "ringback ceases at remote answer"
           },
           {
-            "range": "0.8-3.6",
+            "range": "0.8-2.4",
             "speaker": "Amir",
-            "line": "الو؟ صدای منو داری؟ چه جالب!"
+            "line": "الو؟ صدامو داری؟"
           },
           {
-            "range": "5.0-5.3",
+            "range": "2.8-4.0",
+            "speaker": "Maliheh@phone",
+            "line": "آره، واضح میاد!"
+          },
+          {
+            "range": "4.4-5.4",
+            "speaker": "Amir",
+            "line": "چه جالب!"
+          },
+          {
+            "range": "6.1-6.4",
             "speaker": "FX",
             "line": "end button"
           }
@@ -742,7 +752,8 @@
             "speaker": "FX",
             "line": "quiet room clock, no bell"
           }
-        ]
+        ],
+        "timeJump": "ERA_SCOPE: mobile call in EP25 ended; now foreground state concerns the permanently disconnected antique, not the active mobile/cream line."
       },
       {
         "location": "LR_TRANSITION",
@@ -865,9 +876,9 @@
         "cast": [],
         "call": "offline>offline",
         "camera": "Static medium at shelf",
-        "start": "Closed cardboard box with one distinctive frayed corner, same box from EP26 now moved by editorial ellipsis onto low storage shelf, no label needed.",
+        "start": "Same cardboard box from EP26, flaps loosely folded during move, one frayed corner; now on low storage shelf after editorial ellipsis, no label needed.",
         "action": "Hold on box as an unseen hand leaves crop; door closes offscreen. No phone ring.",
-        "end": "Box closed on low shelf; room darker.",
+        "end": "Box on low shelf, one flap already slightly ajar; room darker.",
         "cues": [
           {
             "range": "1.0-2.6",
@@ -889,7 +900,7 @@
         ],
         "call": "offline>offline",
         "camera": "Close inside open-top box, magical layer",
-        "start": "After short editorial cut, one flap has sagged open; Zangi and Simo visible inside, both disconnected.",
+        "start": "After short editorial cut to darkness, same box on same shelf with one flap ajar; Zangi and Simo visible inside, both disconnected.",
         "action": "Simo tries to cheer Zangi by recalling first romantic call; Zangi smiles faintly.",
         "end": "Both inside box, flap ajar.",
         "cues": [
@@ -1139,7 +1150,8 @@
             "speaker": "AmirOlder",
             "line": "اینجا جاته، کنار میز خودم."
           }
-        ]
+        ],
+        "timeJump": "DEVICE_SCOPE: antique stays offline; state after shot refers exclusively to the separate modern office phone."
       },
       {
         "location": "CLINIC_OFFICE",

@@ -465,9 +465,9 @@
         ],
         "call": "idle>idle",
         "camera": "Low medium at toolbox",
-        "start": "Fan now off by editorial cut; cap lies beside open toolbox; Amir bends toward it.",
-        "action": "As Amir reaches to retrieve cap, a folded cream letter caught under cap drops onto carpet; father picks letter up before Amir can touch it.",
-        "end": "Father holds folded unopened letter; Amir frozen; toolbox open.",
+        "start": "Fan safely switched off during cut; cap on carpet beside open toolbox; folded cream letter still tucked inside toolbox under tools; Amir bends toward cap.",
+        "action": "Amir reaches toward cap and accidentally nudges the open toolbox with his knee; a folded cream letter slides out from UNDER THE TOOLS onto the carpet. Father picks it up before Amir can touch it. The cap stays separate.",
+        "end": "Father holds folded unopened letter taken from toolbox; Amir frozen; toolbox open; cap still on carpet.",
         "cues": [
           {
             "range": "1.3-1.9",
@@ -641,7 +641,8 @@
             "speaker": "Nosratollah",
             "line": "حالا صبر کن، قیمت دیروزو نگفتم!"
           }
-        ]
+        ],
+        "timeJump": "NEW_CALL_ELLIPSIS: evening after EP04; father initiated a different outgoing call offscreen (lift, dial tone, dial, ringback, answer), now connected. Not the earlier call."
       },
       {
         "location": "AMIR_NIGHT",
@@ -712,24 +713,24 @@
       {
         "location": "LR_NIGHT",
         "cast": [
-          "Maliheh",
-          "Nosratollah"
+          "Zangi",
+          "Simo"
         ],
         "call": "live>live",
-        "camera": "Medium at table",
-        "start": "Father still holding yellow handset; Maliheh beside him, waiting.",
-        "action": "Maliheh points toward clock, whispers request to father. Father signals one minute with left index, receiver stays in right hand.",
-        "end": "Father still on call; Maliheh frustrated.",
+        "camera": "Tight table-level object two-shot; all humans out of frame",
+        "start": "Father's unrelated outgoing call remains live offscreen, yellow handset absent from cradle; Simo beside slack yellow handset cord.",
+        "action": "In the private magical layer, Simo catches one coil on slack handset cord, gently releases it without tugging or dropping the call. Zangi complains; Simo nods. Father and Maliheh are NOT visible and cannot hear them.",
+        "end": "Simo free of handset cord; yellow handset still off cradle, father remains connected offscreen.",
         "cues": [
           {
-            "range": "1.0-3.3",
-            "speaker": "Maliheh",
-            "line": "بابا، یه تماس مهم دارم!"
+            "range": "0.8-3.7",
+            "speaker": "Zangi",
+            "line": "خط رو اشغال نکرده، مصادره کرده!"
           },
           {
-            "range": "4.1-5.9",
-            "speaker": "Nosratollah",
-            "line": "یه دقیقه، الان تمومه."
+            "range": "4.2-6.3",
+            "speaker": "Simo",
+            "line": "ملیحه داره دق می‌کنه!"
           }
         ]
       },
@@ -1240,7 +1241,7 @@
   {
     "n": 9,
     "title": "سه زنگ و دل‌شکستگی",
-    "context": "همان شب، امیر تماس قبلی را تمام کرده؛ کمی بعد دوباره تلاش می‌کند.",
+    "context": "همان شب؛ پس از تماس قبلی امیر نامه‌ای را از زیر در خانه ملیحه رسانده و به خانه خودش برگشته است (برش زمانی مشخص). ملیحه پاکت را یافته و امیر دوباره تماس می‌گیرد.",
     "story": "سه نوبت زنگ یک تماس بی‌پاسخ؛ ملیحه نامه‌ای را که امیر پیش از تماس رسانده می‌خواند.",
     "exit": "ملیحه می‌فهمد سفر موقتی و کاری است؛ تصمیم دارد صبح پاسخ تماس او را بدهد.",
     "shots": [
@@ -1318,7 +1319,7 @@
         ],
         "call": "ring>ring",
         "camera": "Medium at table",
-        "start": "Plain yellow handset ringing; Maliheh seated nearby holding closed cream envelope delivered earlier.",
+        "start": "Plain yellow handset ringing; Maliheh seated nearby holding sealed cream envelope which Amir slipped under the entrance door earlier during the explicit time ellipsis.",
         "action": "Third ring. She looks at handset, hesitates but does not touch it; turns to envelope.",
         "end": "Receiver still seated; envelope in her hands.",
         "cues": [
