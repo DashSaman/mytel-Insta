@@ -1,9 +1,8 @@
 # EP01 — الو... فوت نکن! | Flow production guide (verified against the live UI)
 
-Status: characters, voices and the master project are **done and saved in Flow**. Environment plates and the six
-clips are **not generated yet**: Flow rejected automated generation with
-`We noticed some unusual activity … browser extensions that modify the page may cause issues` (nothing was charged).
-Every generation below has to be started by a person (see "How to run a generation").
+Status: **EP01 is produced** (2026-11-28): both environment plates and all six clips exist in the Flow project and
+`EP01_FINAL.mp4` is assembled. Generation has to run from a normal signed-in browser (Chrome); the embedded browser is
+rejected by Flow. This guide is kept as the recipe for the next episodes.
 
 ## Project
 - Flow project: `MYTEL — SEASON 01 — MASTER PROJECT`

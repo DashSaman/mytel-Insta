@@ -61,6 +61,7 @@ def make_placeholder(target: pathlib.Path, label: str, seconds: float = 8.0) -> 
 
 
 def main() -> int:
+    global FPS
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
@@ -73,7 +74,9 @@ def main() -> int:
     ap.add_argument("--placeholders", action="store_true")
     ap.add_argument("--endcard", type=float, default=1.6)
     ap.add_argument("--max-clip", type=float, default=8.2)
+    ap.add_argument("--fps", type=int, default=FPS, help="output frame rate; use the clips' own rate to avoid judder")
     a = ap.parse_args()
+    FPS = a.fps
     clips_dir, fonts_dir, out = pathlib.Path(a.clips), pathlib.Path(a.fonts), pathlib.Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
 

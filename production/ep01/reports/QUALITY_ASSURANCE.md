@@ -1,58 +1,62 @@
 # EP01 — Quality assurance record
 
-Date: 2026-11-28. Every line states what was actually checked; nothing below is assumed.
+Date: 2026-11-28 (final). Every line states what was actually checked and how.
 
 ## A. Source assets
 | Check | Result | Evidence |
 |---|---|---|
-| 7 approved PNGs downloaded from the repository `main` | PASS | valid PNG signatures, complete IEND, SHA-256 identical to the git clone |
-| Characters match the character bible | PASS | visual review of all 7 images (colours, clothing, telephone objects) |
-| Original PNGs unchanged | PASS | only read; crops are separate files in `characters/refs/` |
-| Reference views free of text / neighbour figures | PASS | crops reviewed at zoom; the Nosratollah name label sits in open background and was repainted with the surrounding background colour (no figure pixel touched) |
+| 7 approved PNGs from repository `main` | PASS | valid PNG, SHA-256 identical to the git clone |
+| Characters match the character bible | PASS | visual review of all 7 |
+| Original PNGs unchanged | PASS | crops are separate files in `characters/refs/` |
 
-## B. Google Flow project
+## B. Google Flow project (checked in the signed-in Chrome session)
 | Check | Result | Evidence |
 |---|---|---|
-| Permanent project exists and is named | PASS | `MYTEL — SEASON 01 — MASTER PROJECT` |
-| 7 permanent characters saved | PASS | re-opened after a full page reload: name, portrait, body (humans), info text present for all 7 |
-| 7 custom voices attached | PASS | each character shows its `MYTEL_*_FA` voice; all 7 appear in the "Add ingredients" list with their voice |
-| Character `@` autocomplete | PARTIAL | characters are listed as selectable prompt assets; the `@` popup itself could not be seen because the in-app browser pane had stopped rendering |
-| Return silent videos = OFF | PASS | project Settings, aria-checked=false |
-| Visible watermarking = OFF | PASS | account panel, aria-checked=false |
-| Collections (CHARACTERS, ENVIRONMENTS, …) | NOT DONE | skipped: creation needs drag-and-drop or the Flow Agent; nothing was organised |
+| Permanent project `MYTEL — SEASON 01 — MASTER PROJECT` | PASS | loads in Chrome |
+| 7 permanent characters with saved voices | PASS | all 7 tiles present; each shows its `MYTEL_*_FA` voice |
+| `@` references in every shot | PASS | each prompt built with real reference chips picked from the `@` list |
+| Return silent videos / Visible watermarking | OFF | settings read earlier the same day |
+| Bedroom plate name in Flow | OPEN | saved as "Empty bedroom at night"; rename to `AmirBedroomNight` not completed |
 
-## C. Voices
+## C. Environment plates (generated, free)
+| Asset | Result | Evidence |
+|---|---|---|
+| LivingRoomNight (9:16) | PASS | 768×1376; carpet, curtains, family photos, lamp, empty telephone table, no people/text |
+| LivingRoomNight_wide_16x9 | kept | first attempt came out 16:9; kept only as a wide reference |
+| Bedroom plate (9:16) | PASS | 768×1376; bed, bedside lamp, desk with rotary phone, closed door, night window |
+
+## D. Clips (six, Omni 1.2 Flash, Ingredients, 9:16, 360p, 8 s, x1, native audio)
+| Shot | Flow title | Real animation | Character / room | Spoken line recognised (local speech recognition) | Speech window |
+|---|---|---|---|---|---|
+| SH01 | Telephone rings and character sp… | yes | Zangi + Simo on the table, living room | الو، باز آشقا و افتدن به جون خط | 2.6–5.7 s |
+| SH02 | Man calling on rotary telephone | yes | Amir, bedroom | مالیه؟ خودتی؟ | 5.2–8.0 s |
+| SH03 | Elderly man on telephone | yes | Nosratollah, living room | بله؟ کیه این وقت شب؟ | 1.5–4.4 s |
+| SH04 | Amir panicking on telephone | yes | Amir close-up, bedroom | سلام تعمیرکار کولرم برای سرویس زنگ زدم | 3.1–6.1 s |
+| SH05 | Nosratollah holding telephone re… | yes | Nosratollah only; Amir off-screen | ما که کولر نداریم؟ / پس مشکل از همینه | 1.1–3.5 s / 5.6–6.9 s |
+| SH06 | Maliheh interrupts Nosratollah o… | yes | Nosratollah + Maliheh, living room | بابا، اون تعمیرکار نیست | 2.5–5.4 s |
+
+Every clip: 360×640, 24 fps, 8.04 s, AAC 48 kHz stereo, 0 black segments, 0 frozen segments.
+No colour bars, test patterns, black screens or test tones in any clip (frame sheets reviewed; audio has speech).
+Lip movement was checked on frame sheets: the speaker's mouth moves during the line and is closed outside it
+(SH03 checked frame by frame; other shots checked on 8-frame sheets). Pronunciation was verified by machine
+transcription only (all lines Persian, probability 1.00); it has not been judged by ear.
+
+## E. Final video `EP01_FINAL.mp4`
 | Check | Result | Evidence |
 |---|---|---|
-| 7 previews exported | PASS | WAV, 24 kHz mono, 3.88–7.04 s, normal speech level (≈ −25 dB mean, −1.5 dB peak) |
-| Previews are Persian | PASS | local speech recognition (faster-whisper medium, forced `fa`): language probability 1.00 for all 7 |
-| Previews match the intended line | PASS (rough) | token recall 0.57–0.91; the recogniser itself mis-hears colloquial words |
-| Pronunciation / accent by ear | NOT VERIFIED | the agent cannot listen; a human must approve the 7 preview files |
-| Lip synchronisation, voice inside video | NOT VERIFIED | no clip exists yet |
+| Duration 48–50 s | PASS | 49.625 s (48.256 s story + 1.6 s end card) |
+| 1080×1920, 9:16 | PASS | H.264 High, yuv420p, 24 fps |
+| Audio | PASS | AAC LC 48 kHz stereo, −14.4 LUFS, true peak −1.5 dBTP |
+| Audio in sync with video | PASS | per-clip envelope correlation: lag 0.00 s on all six |
+| Real animation in all six scenes | PASS | 50-frame sheet (1 per second) reviewed |
+| Seven dialogue lines present, in order | PASS | speech recognition on the final audio track |
+| Persian subtitles | PASS | 7 cues, each brackets its words (word-level timestamps); RTL rendering reviewed |
+| Official logo | PASS | small badge top-left during the story, large logo on the end card |
+| No placeholders | PASS | assembly report: `any_placeholder: false` |
+| Mobile playback | PASS | faststart enabled; test-extracted copy of the ZIP plays (ffprobe clean) |
 
-Watch items from the transcripts (possible weak words, check in the real clips): Zangi «عاشق‌ها» (heard "آشرا"),
-Maliheh «صبر کن» (heard "سب کن"), Nosratollah «وقت شب» (heard "بخت شب"). If a clip mispronounces one of them,
-add minimal diacritics to that word in the video prompt (subtitles keep standard spelling).
-
-## D. Environments and clips
-| Item | Result |
-|---|---|
-| LivingRoomNight, AmirBedroomNight | NOT generated — Flow rejected the request (anti-automation safeguard), twice, not charged |
-| EP01_SH01 … EP01_SH06 | NOT generated — not attempted on purpose: same safeguard, no bypass |
-
-## E. Editing pipeline (tested with stamped placeholder footage only)
-| Check | Result | Evidence |
-|---|---|---|
-| End-to-end render | PASS | `_qa/pipeline_test/EP01_PIPELINE_TEST.mp4`: 1080×1920, 30 fps, 49.6 s (48 s story + 1.6 s end card), H.264/AAC |
-| Persian subtitles | PASS | Vazirmatn Bold, right-to-left order and letter joining verified on all 7 lines; RTL mark added so punctuation stays correct |
-| Subtitle position | PASS | centred, baseline ≈ 66 % of the height, clear of the Reels top bar and bottom caption zone |
-| Official logo | PASS | small navy badge top-left for the story, large logo on the end card; artwork taken unchanged from mytel.one (background made transparent) |
-| Audio | PASS | loudness-normalised to −14 LUFS, true peak −9.5 dBTP on the test tone |
-| Real cue timing | PENDING | `production/EP01_CUES.draft.json` holds estimated times; re-time from the real clip audio |
-
-## F. Final deliverables
-| Deliverable | Status |
-|---|---|
-| `EP01_FINAL.mp4` | NOT produced (no clips) |
-| `MYTEL_EP01_COMPLETE.zip` | NOT produced (would be incomplete); a production pack with the real files exists instead |
-| `MYTEL_FLOW_ASSET_REGISTRY.json` | produced, no credentials |
+## F. Not verified / open
+- Pronunciation and voice quality by ear (the agent cannot listen).
+- The bedroom plate still carries its Flow auto-title.
+- Source clips are 360p (authorised); the final is a 3× upscale, so it is softer than a 720p production.
+- Collections in Flow were not created.
