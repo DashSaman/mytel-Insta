@@ -90,6 +90,7 @@ if(!v.ok||neg.some(x=>!x.rejected)){console.error(JSON.stringify({v,neg},null,2)
 const files=ds.map(e=>[`seasons/season-01/episodes/${epId(e.n)}.md`,renderEpisode(e,cfg)]);
 files.push(["seasons/season-01/season-outline.md",renderOutline(ds)],["seasons/season-01/episodes.csv",renderCSV(ds)]);
 if(process.argv.includes("--render"))for(const [p,c] of files)writeFileSync(resolve(root,p),c,"utf8");
-const bad=files.filter(([p,c])=>readFileSync(resolve(root,p),"utf8")!==c).map(([p])=>p);
+const normalizeEol=s=>s.replace(/\r\n/g,"\n");
+const bad=files.filter(([p,c])=>normalizeEol(readFileSync(resolve(root,p),"utf8"))!==normalizeEol(c)).map(([p])=>p);
 if(bad.length){console.error("JSON/Markdown drift",bad);process.exit(1);}
 console.log(JSON.stringify({staticPreflight:"PASS",...v.stats,syncedFiles:files.length,negativeTests:neg,warning:"Static screenplay only; no media or credit authorization."},null,2));
