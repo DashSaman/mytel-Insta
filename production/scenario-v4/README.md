@@ -19,3 +19,6 @@ The first actual pilot cost 48 credits according to the historical production re
 No claim of perfect generation, exact timing enforcement by Flow, zero failures, or real video validation.
 
 Executable media review gate: [media-gate.mjs](media-gate.mjs); see QA-GATE for required preflight records and actual V4 subtitles. No V1 cues allowed.
+
+## Every episode — end signature
+Mandatory recurring spoken CTA after the cliffhanger: «قسمت بعدی؟ پیج رو فالو کن!» plus matching Persian end-card text. Use the shared CTA-POLICY, add locally after the six story shots, no seventh paid generation. Actual audible CTA is a release requirement; preserve 48–50 s and story dialogue. See [CTA-POLICY](CTA-POLICY.md).
