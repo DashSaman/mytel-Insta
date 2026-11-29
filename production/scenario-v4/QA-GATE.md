@@ -28,3 +28,6 @@ This validates records only; never fabricates evidence or replaces current UI ch
 
 ## Mandatory CTA check
 Mandatory recurring spoken CTA after the cliffhanger: «قسمت بعدی؟ پیج رو فالو کن!» plus matching Persian end-card text. Use the shared CTA-POLICY, add locally after the six story shots, no seventh paid generation. Actual audible CTA is a release requirement; preserve 48–50 s and story dialogue. Prepare and review the reusable CTA audio at G1/G2, include any real cost in G3, then measure and add its subtitle after the narrative media gate. G5 HOLD if the CTA audio/text is missing, clipped, unintelligible, overlapping story dialogue or outside the 48–50s final duration. The executable media gate still covers the six narrative clips only.
+
+## S0–S2 safe-submit gate (mandatory for every clip)
+Follow [FLOW-SAFE-SUBMIT](FLOW-SAFE-SUBMIT.md). This operational gate applies before and after each deliberate click. Full prompt readback, actual ref verification and charge reconciliation are required; never press Enter in the composer. For explicitly authorized review-only production, follow the separate provisional path in the safe-submit policy; strict final acceptance and media-gate remain unchanged.

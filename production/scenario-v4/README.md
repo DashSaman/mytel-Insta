@@ -22,3 +22,6 @@ Executable media review gate: [media-gate.mjs](media-gate.mjs); see QA-GATE for 
 
 ## Every episode — end signature
 Mandatory recurring spoken CTA after the cliffhanger: «قسمت بعدی؟ پیج رو فالو کن!» plus matching Persian end-card text. Use the shared CTA-POLICY, add locally after the six story shots, no seventh paid generation. Actual audible CTA is a release requirement; preserve 48–50 s and story dialogue. See [CTA-POLICY](CTA-POLICY.md).
+
+## Safe prompt delivery
+[FLOW-SAFE-SUBMIT](FLOW-SAFE-SUBMIT.md) is mandatory before every shot. `prepare-flow-prompt.mjs` produces exact single-line prompts offline, no network/submit action. Windows CRLF is normalized for the static Markdown drift comparison; all substantive differences still fail. Actual review-only versus FINAL remains distinguished.

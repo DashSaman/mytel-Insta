@@ -16,3 +16,6 @@ Purpose: invite viewers to follow the same Instagram page for the next videos an
 - Final QA: play the actual MP4 and verify the full audible exact CTA, correct Persian text, correct placement, no overlapping lines, real animation and 48–50 s. Include the reusable CTA source WAV or other actual audio file, card/overlay asset, measured cue and review evidence in the final ZIP. Reject silent/text-only, beep, fake or clipped CTA.
  
 Apply to EP01–EP30 and all subsequent Mytel episodes. The six-story-shot JSON and exact narrative dialogue are unchanged.
+
+## Review-only exception
+When the user explicitly authorizes provisional review production, missing/untested CTA audio is a final-release blocker, not a blocker to the six narrative clips. Follow [FLOW-SAFE-SUBMIT](FLOW-SAFE-SUBMIT.md). Do not falsify strict G2 or G5 PASS; label a real playable review version REVIEW, not FINAL. The spoken CTA remains mandatory for publication.
